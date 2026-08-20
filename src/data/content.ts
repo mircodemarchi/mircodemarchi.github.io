@@ -120,7 +120,7 @@ export const it: SiteContent = {
     { value: '11', label: 'pubblicazioni internazionali' },
     { value: '110/110', label: 'con lode, due lauree' },
     { value: '6 mesi', label: 'di ricerca in Canada' },
-    { value: '7', label: 'persone nel team oggi' },
+    { value: '7', label: 'persone nel mio team Scrum' },
   ],
 
   timeline: [
@@ -130,13 +130,13 @@ export const it: SiteContent = {
     { period: '2019 – 2021', title: 'Le prime collaborazioni con le aziende', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Azienda', text: 'Firmware embedded per l\u2019IoT (BOXIO) e riconoscimento vocale per la ristorazione: la ricerca incontra il prodotto.' },
     { period: '2022 – 2025', title: 'Dottorato in Informatica', place: 'Università di Verona · DIMI', tag: 'academia', tagLabel: 'Accademia', text: 'Analisi del movimento umano multi-modale per l\u2019edge computing: sensori IMU, stima della posa, telemedicina e sicurezza industriale.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Accademia', text: 'Sei mesi a ottimizzare reti neurali convoluzionali su dispositivi embedded dotati di GPU.' },
-    { period: 'febbraio 2025', title: 'Project Manager', place: 'Digital Restaurant · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Dopo il dottorato, la carriera in un\u2019azienda piccola: oggi guido un team di 7 persone nel software con AI per la ristorazione.' },
+    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Dopo il dottorato, la carriera in un\u2019azienda piccola: oggi guido un team di 7 persone nel software con AI per le aziende.' },
   ],
 
   researchAreas: [
     { icon: 'sensor', title: 'Fusione di sensori', text: 'Stima della posa umana multi-persona: sensori IMU indossabili e telecamere, per identificare e tracciare con precisione.' },
     { icon: 'heart', title: 'Telemedicina', text: 'Piattaforma privacy-preserving per la stima 3D della posa nelle case dei pazienti, con rilevazione delle cadute.' },
-    { icon: 'shield', title: 'Sicurezza Industriale', text: 'Multi-persona e multi-vista per l\u2019Industria 4.0: previsione della posa, collisioni uomo-macchina, zone di pericolo.' },
+    { icon: 'shield', title: 'Sicurezza Industriale', text: 'Rilevazioni multi-persona e multi-vista per l\u2019Industria 4.0: previsione della posa, collisioni uomo-macchina, zone di pericolo.' },
     { icon: 'chip', title: 'Ottimizzazione per l\u2019edge', text: 'Pruning, quantizzazione e protocolli ROS/CPU-iGPU zero-copy per l\u2019inferenza su dispositivi a basso consumo.' },
   ],
 
@@ -351,11 +351,11 @@ export const it: SiteContent = {
     {
       period: 'febbraio 2025 – oggi',
       role: 'Project Manager',
-      place: 'Digital Restaurant',
+      place: 'ADI Labs',
       current: true,
       details: [
-        'Gestione di un team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi ristorativi.',
-        'Metodo: framework SCRUM.',
+        'Gestione di un team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
+        'Metodo: framework Scrum.',
       ],
     },
     {
@@ -427,12 +427,12 @@ export const it: SiteContent = {
   skillGroups: [
     { title: 'Deep Learning', items: ['TensorFlow', 'PyTorch', 'TorchVision', 'C++ Torch'] },
     { title: 'Embedded platforms', items: ['NVIDIA Jetson', 'Raspberry Pi', 'Arduino'] },
-    { title: 'Firmware and protocols', items: ['IAR Embedded', 'MCUXpresso SDK', 'Zigbee', 'Modbus', 'ROS', 'ZeroCopy'] },
     { title: 'Programming languages', items: ['C', 'C++', 'CUDA', 'Python', 'JavaScript'] },
-    { title: 'Software engineering', items: ['NestJS', 'NextJS', 'Postgres', 'MongoDB'] }
+    { title: 'Software engineering', items: ['NestJS', 'NextJS', 'Postgres', 'MongoDB'] },
+    { title: 'Firmware and protocols', items: ['IAR Embedded', 'MCUXpresso SDK', 'Zigbee', 'Modbus', 'ROS', 'ZeroCopy'] }
   ],
 
-  tools: ['GitFlow', 'SCRUM'],
+  tools: ['Scrum', 'GitFlow'],
 
   marqueeItems: [
     'Python',
@@ -447,7 +447,7 @@ export const it: SiteContent = {
     'Embedded',
     'NVIDIA Jetson',
     'GPU',
-    'SCRUM',
+    'Scrum',
     'Project Management'
   ],
 };
@@ -461,7 +461,7 @@ export const en: SiteContent = {
     { value: '11', label: 'international publications' },
     { value: '110/110', label: 'with honors, two degrees' },
     { value: '6 months', label: 'of research in Canada' },
-    { value: '7', label: 'people on the team today' },
+    { value: '7', label: 'people in my Scrum team' },
   ],
 
   timeline: [
@@ -471,7 +471,7 @@ export const en: SiteContent = {
     { period: '2019 – 2021', title: 'First collaborations with companies', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Industry', text: 'Embedded firmware for IoT (BOXIO) and speech recognition for hospitality: research meets product.' },
     { period: '2022 – 2025', title: 'PhD in Computer Science', place: 'University of Verona · DIMI', tag: 'academia', tagLabel: 'Academia', text: 'Multi-modal human motion analysis for edge computing: IMU sensors, pose estimation, telemedicine, and industrial safety.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Academia', text: 'Six months optimizing convolutional neural networks on GPU-enabled embedded devices.' },
-    { period: 'February 2025', title: 'Project Manager', place: 'Digital Restaurant · Verona', tag: 'industry', tagLabel: 'Industry', text: 'After the PhD, a career in a small company: today I lead a 7-person team building AI software for the restaurant industry.' },
+    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'After the PhD, a career in a small company: today I lead a 7-person team building AI software for companies.' },
   ],
 
   researchAreas: [
@@ -693,11 +693,11 @@ export const en: SiteContent = {
     {
       period: 'February 2025 – today',
       role: 'Project Manager',
-      place: 'Digital Restaurant',
+      place: 'ADI Labs',
       current: true,
       details: [
-        'Leading a team of 7 people building software with artificial intelligence models supporting restaurant processes.',
-        'Method: SCRUM framework.',
+        'Leading a team of 7 people building software with artificial intelligence models supporting companies processes.',
+        'Method: Scrum framework.',
       ],
     },
     {
@@ -769,12 +769,12 @@ export const en: SiteContent = {
   skillGroups: [
     { title: 'Deep Learning', items: ['TensorFlow', 'PyTorch', 'TorchVision', 'C++ Torch'] },
     { title: 'Embedded platforms', items: ['NVIDIA Jetson', 'Raspberry Pi', 'Arduino'] },
-    { title: 'Firmware and protocols', items: ['IAR Embedded', 'MCUXpresso SDK', 'Zigbee', 'Modbus', 'ROS', 'ZeroCopy'] },
     { title: 'Programming languages', items: ['C', 'C++', 'CUDA', 'Python', 'JavaScript'] },
-    { title: 'Software engineering', items: ['NestJS', 'NextJS', 'Postgres', 'MongoDB'] }
+    { title: 'Software engineering', items: ['NestJS', 'NextJS', 'Postgres', 'MongoDB'] },
+    { title: 'Firmware and protocols', items: ['IAR Embedded', 'MCUXpresso SDK', 'Zigbee', 'Modbus', 'ROS', 'ZeroCopy'] }
   ],
 
-  tools: ['GitFlow', 'SCRUM'],
+  tools: ['Scrum', 'GitFlow'],
 
   marqueeItems: [
     'Python',
@@ -789,7 +789,7 @@ export const en: SiteContent = {
     'Embedded',
     'NVIDIA Jetson',
     'GPU',
-    'SCRUM',
+    'Scrum',
     'Project Management'
   ],
 };
@@ -899,7 +899,7 @@ export const ui: Record<Locale, UiStrings> = {
     hero: {
       eyebrow: 'Ciao, sono',
       role: 'Project Manager · PhD in Computer Science · AI & Edge Computing',
-      intro: 'Dopo un dottorato e undici pubblicazioni, oggi guido un team in azienda. La ricerca resta, cambia il contesto.',
+      intro: 'Dopo un dottorato e pubblicazioni internazionali, oggi guido un team in azienda. La ricerca resta, cambia il contesto.',
       ctaStory: 'Scopri la mia storia',
       photoAlt: 'Ritratto di Mirco De Marchi',
       location: 'Verona, Italia',
@@ -914,20 +914,20 @@ export const ui: Record<Locale, UiStrings> = {
       academicText: "Dall\u2019Università di Verona al dottorato: studio, ricerca e insegnamento.",
       academicPoints: [
         'Laurea triennale e magistrale: 110/110 con lode',
-        'PhD in Informatica: analisi del movimento umano per l\u2019edge computing',
+        'PhD in Informatica: analisi del movimento su edge computing',
         '11 pubblicazioni in conferenze e riviste internazionali',
         'Visiting student alla University of Waterloo (2024)',
-        'Tutor in corsi di programmazione, sistemi operativi e architetture',
+        'Tutor in corsi di programmazione, sistemi operativi e architetture parallele',
       ],
       academicCta: 'Scopri la ricerca',
       industryPeriod: '2019 – oggi',
       industryTitle: 'Il mondo aziendale',
       industryText: 'Collaborazioni con aziende del territorio, fino alla carriera aziendale di oggi.',
       industryPoints: [
-        'Sviluppatore firmware embedded per EDALab (BOXIO, Industria 4.0)',
-        'Sviluppo software per Digital Restaurant: riconoscimento vocale',
+        'Sviluppatore firmware embedded per EDALab (Industria 4.0)',
+        'Sviluppo software per Digital Restaurant: riconoscimento vocale e NLP',
         'Progetti finanziati in collaborazione con imprese del territorio',
-        'Oggi: Project Manager, team di 7 persone, framework SCRUM',
+        'Oggi: Project Manager, team di 7 persone, framework Scrum',
       ],
       industryCta: 'Scopri il mondo aziendale',
     },
@@ -939,25 +939,25 @@ export const ui: Record<Locale, UiStrings> = {
     currentRole: {
       eyebrow: 'Oggi',
       title: 'Project Manager in azienda',
-      text: 'Dopo il dottorato ho scelto la carriera aziendale. Oggi lavoro in Digital Restaurant, a Verona.',
+      text: 'Dopo il dottorato ho scelto la carriera aziendale. Oggi lavoro in ADI Labs, a Verona.',
       period: 'febbraio 2025 — oggi',
       location: 'Verona, Italia',
       descBefore: 'Guido un team di',
       descTeam: '7 persone',
-      descAfter: 'che sviluppa software con modelli di intelligenza artificiale per i processi ristorativi.',
-      badges: ['SCRUM', 'Gestione team', 'AI', 'Ristorazione'],
+      descAfter: 'che sviluppa software con modelli di intelligenza artificiale.',
+      badges: ['Scrum', 'Gestione team', 'AI'],
       inBrief: 'In breve',
       summary: [
         'Team di 7 persone',
-        'Framework SCRUM',
-        'AI applicata alla ristorazione',
+        'Framework Scrum',
+        'AI applicata nell\u2019operatività delle aziende',
         'Dall\u2019idea al rilascio',
       ],
     },
     researchAreas: {
       eyebrow: 'Ricerca',
       title: 'Quello che ho studiato',
-      text: 'Capire il movimento umano con i sensori e farlo girare in tempo reale su dispositivi a basso consumo.',
+      text: 'Analizzare il movimento delle persone con i sensori e riuscirci in tempo reale su dispositivi a basso consumo.',
       linkLabel: 'Tutte le pubblicazioni e l\u2019esperienza di ricerca',
     },
     publications: { firstAuthor: 'primo autore', read: 'Leggi' },
@@ -1031,7 +1031,7 @@ export const ui: Record<Locale, UiStrings> = {
         'Embedded firmware developer for EDALab (BOXIO, Industry 4.0)',
         'Software development for Digital Restaurant: speech recognition',
         'Funded projects in collaboration with local companies',
-        'Today: Project Manager, team of 7 people, SCRUM framework',
+        'Today: Project Manager, team of 7 people, Scrum framework',
       ],
       industryCta: 'Explore the corporate world',
     },
@@ -1043,18 +1043,18 @@ export const ui: Record<Locale, UiStrings> = {
     currentRole: {
       eyebrow: 'Today',
       title: 'Project Manager in industry',
-      text: 'After my PhD I chose a corporate career. Today I work at Digital Restaurant in Verona.',
+      text: 'After my PhD I chose a corporate career. Today I work at ADI Labs in Verona.',
       period: 'February 2025 — today',
       location: 'Verona, Italy',
       descBefore: 'I lead a team of',
       descTeam: '7 people',
-      descAfter: 'building software with artificial intelligence models for the restaurant industry.',
-      badges: ['SCRUM', 'Team management', 'AI', 'Hospitality'],
+      descAfter: 'building software with artificial intelligence models for industries needs.',
+      badges: ['Scrum', 'Team management', 'AI'],
       inBrief: 'In short',
       summary: [
         'Team of 7 people',
-        'SCRUM framework',
-        'AI applied to hospitality',
+        'Scrum framework',
+        'AI applied to industries operations',
         'From idea to release',
       ],
     },
