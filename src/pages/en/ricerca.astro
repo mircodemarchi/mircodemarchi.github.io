@@ -8,6 +8,7 @@ import Reveal from '../../components/Reveal.astro';
 import Icon from '../../components/Icon.astro';
 import ContactCta from '../../components/ContactCta.astro';
 import { getContent } from '../../data/content';
+import { linkify } from '../../data/content';
 import type { Locale } from '../../data/content';
 
 const locale: Locale = 'en';
@@ -54,7 +55,7 @@ const { data, t } = getContent(locale);
               <article class="card p-6 transition duration-300 hover:border-sky-400/30">
                 <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
                   <span class="text-sm font-medium text-sky-600 dark:text-sky-300">{exp.period}</span>
-                  <span class="text-sm text-slate-400 dark:text-slate-500">{exp.place}</span>
+                  <span class="text-sm text-slate-400 dark:text-slate-500" set:html={linkify(exp.place)} />
                 </div>
                 <h3 class="mt-2 font-display text-xl font-semibold text-slate-900 dark:text-slate-100">{exp.role}</h3>
                 {exp.supervisor && <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">{t.research.supervisor} {exp.supervisor}</p>}
@@ -91,7 +92,7 @@ const { data, t } = getContent(locale);
               <article class="card h-full p-6 transition duration-300 hover:border-sky-400/30">
                 <p class="text-sm font-medium text-sky-600 dark:text-sky-300">{item.period}</p>
                 <h3 class="mt-2 font-display text-lg font-semibold text-slate-900 dark:text-slate-100">{item.course}</h3>
-                <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">{item.place}</p>
+                <p class="mt-1 text-sm text-slate-500 dark:text-slate-400" set:html={linkify(item.place)} />
                 {item.note && <p class="mt-2 text-sm text-slate-400 dark:text-slate-500">{item.note}</p>}
               </article>
             </Reveal>

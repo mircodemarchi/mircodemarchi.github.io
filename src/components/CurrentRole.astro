@@ -1,5 +1,5 @@
 ---
-import { getContent } from '../data/content';
+import { getContent, linkify } from '../data/content';
 import type { Locale } from '../data/content';
 import SectionHeading from './SectionHeading.astro';
 import Reveal from './Reveal.astro';
@@ -28,7 +28,7 @@ const { currentRole } = t;
         <div class="grid gap-10 lg:grid-cols-2">
           <div>
             <p class="eyebrow">{currentRole.period}</p>
-            <h3 class="mt-3 font-display text-3xl font-semibold text-slate-900 dark:text-slate-50">ADI Labs</h3>
+            <h3 class="mt-3 font-display text-3xl font-semibold text-slate-900 dark:text-slate-50"><span set:html={linkify('ADI Labs')} /></h3>
             <p class="mt-2 flex items-center gap-1.5 text-sm text-amber-600 dark:text-amber-300">
               <Icon name="map-pin" class="size-4" /> {currentRole.location}
             </p>

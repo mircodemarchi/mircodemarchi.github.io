@@ -1,5 +1,5 @@
 ---
-import { getContent } from '../data/content';
+import { getContent, linkify } from '../data/content';
 import type { Locale } from '../data/content';
 import Reveal from './Reveal.astro';
 import Icon from './Icon.astro';
@@ -31,7 +31,7 @@ const list = limit ? data.publications.slice(0, limit) : data.publications;
             >
               {pub.kindLabel}
             </span>
-            <span class="text-xs uppercase tracking-wider text-slate-400 dark:text-slate-500">{pub.venue}</span>
+            <span class="text-xs uppercase tracking-wider text-slate-400 dark:text-slate-500" set:html={linkify(pub.venue)} />
             {pub.firstAuthor && (
               <span class="rounded-full bg-amber-400/15 px-3 py-1 text-xs font-semibold text-amber-600 dark:text-amber-300">
                 {t.publications.firstAuthor}

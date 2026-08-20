@@ -15,6 +15,22 @@ export interface Social {
   icon: SocialIcon;
 }
 
+/**
+ * Wraps the names of the institutions/companies worked with in anchor tags.
+ * NOTE: "Digital Restaurant" is intentionally NOT linked.
+ */
+export function linkify(text: string): string {
+  const links: Array<[RegExp, string]> = [
+    [/(ADI Labss?|ADILabs?)/g, 'https://www.adilabs.it'],
+    [/EDALab/g, 'https://www.edalab.it'],
+    [/(University of Verona|Universit\u00e0 di Verona|Universit\u00e0 de Verona)/g, 'https://www.univr.it'],
+    [/(Progetto Scoperta \(TANDEM\)|Scoperta Project \(TANDEM\))/g, 'https://tandem.univr.it'],
+  ];
+  return links.reduce((acc, [pattern, url]) => {
+    return acc.replace(pattern, (match) => `<a href="${url}" target="_blank" rel="noopener noreferrer" class="link-underline">${match}</a>`);
+  }, text);
+}
+
 export const socials: Social[] = [
   { label: 'Email', href: 'mailto:info@mircodemarchi.com', handle: 'info@mircodemarchi.com', icon: 'mail' },
   { label: 'GitHub', href: 'https://github.com/mircodemarchi', handle: '@mircodemarchi', icon: 'github' },
@@ -48,7 +64,7 @@ export interface ResearchArea {
   text: string;
 }
 
-export type PublicationKind = 'conference' | 'journal';
+export type PublicationKind = 'conference' | 'journal' | 'thesis';
 
 export interface Publication {
   authors: string;
@@ -142,17 +158,17 @@ export const it: SiteContent = {
 
   publications: [
     {
+      authors: 'Mirco De Marchi',
+      title: 'On the Multi-Modal Human Motion Analysis for Edge Computing',
+      venue: 'Università di Verona, Dipartimento di Ingegneria per la Medicina d\u2019Innovazione',
+      year: 2025,
+      kind: 'thesis',
+      kindLabel: 'Thesis',
+    },
+    {
       authors: 'Michele Boldo, Mirco De Marchi, Enrico Martini, Stefano Aldegheri, Davide Quaglia, Nicola Bombieri, Franco Fummi',
       title: 'BeFine: Offloading Real-time Multi-camera 3D Human Pose Estimation on Edge Computing Devices',
       venue: 'Expert Systems with Applications',
-      year: 2024,
-      kind: 'journal',
-      kindLabel: 'Rivista',
-    },
-    {
-      authors: 'Federico Cunico, Stefano Aldegheri, Andrea Avogaro, Michele Boldo, Nicola Bombieri, Luigi Capogrosso, Ariel Caputo, Damiano Carra, Stefano Centomo, Dong Seon Cheng, Ettore Cinquetti, Marco Cristani, Mirco De Marchi, Florenc Demrozi, et al.',
-      title: 'Enhancing Safety and Privacy in Industry 4.0: The ICE Laboratory Case Study',
-      venue: 'IEEE Access',
       year: 2024,
       kind: 'journal',
       kindLabel: 'Rivista',
@@ -167,9 +183,17 @@ export const it: SiteContent = {
       firstAuthor: true,
     },
     {
+      authors: 'Federico Cunico, Stefano Aldegheri, Andrea Avogaro, Michele Boldo, Nicola Bombieri, Luigi Capogrosso, Ariel Caputo, Damiano Carra, Stefano Centomo, Dong Seon Cheng, Ettore Cinquetti, Marco Cristani, Mirco De Marchi, Florenc Demrozi, et al.',
+      title: 'Enhancing Safety and Privacy in Industry 4.0: The ICE Laboratory Case Study',
+      venue: 'IEEE Access',
+      year: 2024,
+      kind: 'journal',
+      kindLabel: 'Rivista',
+    },
+    {
       authors: 'Michele Boldo, Mirco De Marchi, Enrico Martini, Stefano Aldegheri, Nicola Bombieri',
       title: 'Domain-Adaptive Online Active Learning for Real-Time Human Pose Estimation at the Edge',
-      venue: 'IEEE TCAD · CASES 2024',
+      venue: 'IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems',
       year: 2024,
       kind: 'journal',
       kindLabel: 'Rivista',
@@ -335,6 +359,8 @@ export const it: SiteContent = {
   ],
 
   teaching: [
+    { period: 'aprile – maggio 2026', course: 'Programmazione di sistemi ciberfisici (2^ ed.)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
+    { period: 'aprile – maggio 2026', course: 'Interazione efficace con l\u2019AI (2^ ed.)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
     { period: 'aprile – maggio 2025', course: 'Programmazione di sistemi ciberfisici', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
     { period: 'aprile – maggio 2025', course: 'Interazione efficace con l\u2019AI', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
     { period: 'febbraio 2023 – luglio 2024', course: 'Linguaggi e strumenti di programmazione con laboratorio', place: 'Università di Verona', note: 'Responsabile del corso: Nicola Bombieri · €840' },
@@ -356,6 +382,15 @@ export const it: SiteContent = {
       details: [
         'Gestione di un team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
         'Metodo: framework Scrum.',
+      ],
+    },
+    {
+      period: 'settembre 2025 – novembre 2025',
+      role: 'Sviluppo connettore ROS per sistema di visione su scheda NVIDIA',
+      place: 'EDALab',
+      details: [
+        'Sviluppo protocollo di comunicazione ROS2 per piattaforma embedded NVIDIA Jetson.',
+        'Ottimizzazione della pipeline di comunicazione di sistema ciberfisico di visione.',
       ],
     },
     {
@@ -484,6 +519,14 @@ export const en: SiteContent = {
 
   publications: [
     {
+      authors: 'Mirco De Marchi',
+      title: 'On the Multi-Modal Human Motion Analysis for Edge Computing',
+      venue: 'University of Verona, Department of Engineering for Innovation in Medicine',
+      year: 2025,
+      kind: 'thesis',
+      kindLabel: 'Thesis',
+    },
+    {
       authors: 'Michele Boldo, Mirco De Marchi, Enrico Martini, Stefano Aldegheri, Davide Quaglia, Nicola Bombieri, Franco Fummi',
       title: 'BeFine: Offloading Real-time Multi-camera 3D Human Pose Estimation on Edge Computing Devices',
       venue: 'Expert Systems with Applications',
@@ -511,7 +554,7 @@ export const en: SiteContent = {
     {
       authors: 'Michele Boldo, Mirco De Marchi, Enrico Martini, Stefano Aldegheri, Nicola Bombieri',
       title: 'Domain-Adaptive Online Active Learning for Real-Time Human Pose Estimation at the Edge',
-      venue: 'IEEE TCAD · CASES 2024',
+      venue: 'IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems',
       year: 2024,
       kind: 'journal',
       kindLabel: 'Journal',
@@ -677,6 +720,8 @@ export const en: SiteContent = {
   ],
 
   teaching: [
+    { period: 'April – May 2026', course: 'Programming of cyber-physical systems (2nd ed.)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
+    { period: 'April – May 2026', course: 'Effective interaction with AI (2nd ed.)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
     { period: 'April – May 2025', course: 'Programming of cyber-physical systems', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
     { period: 'April – May 2025', course: 'Effective interaction with AI', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
     { period: 'February 2023 – July 2024', course: 'Programming languages and tools with laboratory', place: 'University of Verona', note: 'Course holder: Nicola Bombieri · €840' },
@@ -698,6 +743,15 @@ export const en: SiteContent = {
       details: [
         'Leading a team of 7 people building software with artificial intelligence models supporting companies processes.',
         'Method: Scrum framework.',
+      ],
+    },
+    {
+      period: 'September 2025 – November 2025',
+      role: 'Porting of ROS algorithms to NVIDIA boards for the detection and the pose estimation of objects',
+      place: 'EDALab',
+      details: [
+        'Development of ROS2 communication protocol for NVIDIA Jetson embedded platform.',
+        'Optimization of the vision cyber-physical system communication pipeline.',
       ],
     },
     {
@@ -964,7 +1018,7 @@ export const ui: Record<Locale, UiStrings> = {
     skills: { toolsHeading: 'Strumenti e metodi' },
     contactCta: {
       eyebrow: 'Contatti',
-      title: 'Parliamo?',
+      title: 'Scrivimi',
       text: 'Vuoi conoscere il mio percorso? Scrivimi, rispondo volentieri.',
       emailCta: "Scrivimi un'email",
     },
