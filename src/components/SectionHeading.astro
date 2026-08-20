@@ -1,0 +1,26 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  text?: string;
+  center?: boolean;
+  id?: string;
+}
+
+const { eyebrow, title, text, center = false, id } = Astro.props;
+---
+
+<div
+  id={id}
+  class:list={['max-w-3xl', center ? 'mx-auto text-center' : '']}
+>
+  <p class="eyebrow reveal" data-reveal-dir="left" data-reveal-rate="fast">{eyebrow}</p>
+  <h2 class="mask-line mt-3" data-reveal-dir="left">
+    <span
+      class="mask-line-inner text-balance font-display text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl dark:text-slate-50"
+    >
+      {title}
+    </span>
+  </h2>
+  {text && <p class="reveal mt-5 text-base leading-relaxed text-slate-500 sm:text-lg dark:text-slate-400">{text}</p>}
+</div>

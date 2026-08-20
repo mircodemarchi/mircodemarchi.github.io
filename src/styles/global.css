@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+/* Dark mode basata su classe .dark (toggle manuale), invece che su prefers-color-scheme */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+  :root {
+    color-scheme: light;
+  }
+  .dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply overflow-x-hidden bg-[#faf9f6] font-sans text-slate-600 antialiased dark:bg-[#0b0b0d] dark:text-slate-300;
+  }
+  ::selection {
+    @apply bg-amber-400/25 text-slate-900 dark:text-amber-50;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-amber-400;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .section-pad {
+    @apply py-20 sm:py-28;
+  }
+  .card {
+    @apply rounded-2xl border border-slate-200 bg-slate-50/60 dark:border-white/10 dark:bg-white/[0.03];
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.25em] text-amber-600 dark:text-amber-400;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-amber-400/10 transition duration-300 hover:-translate-y-0.5 hover:bg-amber-300 hover:shadow-xl hover:shadow-amber-400/25;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-800 transition duration-300 hover:-translate-y-0.5 hover:border-amber-500 hover:text-amber-600 dark:border-white/15 dark:text-slate-200 dark:hover:border-amber-400/60 dark:hover:text-amber-300;
+  }
+  .link-underline {
+    @apply text-slate-700 underline decoration-amber-500/70 decoration-2 underline-offset-4 transition hover:text-amber-600 hover:decoration-amber-500 dark:text-slate-200 dark:decoration-amber-400/60 dark:hover:text-amber-300 dark:hover:decoration-amber-400;
+  }
+}
+
+/* ---- Navbar state ---- */
+#site-nav {
+  transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
+}
+#site-nav.nav-scrolled {
+  background-color: rgb(255 255 255 / 0.85);
+  border-bottom: 1px solid rgb(15 23 42 / 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgb(0 0 0 / 0.08);
+}
+.dark #site-nav.nav-scrolled {
+  background-color: rgb(2 6 23 / 0.85);
+  border-bottom-color: rgb(255 255 255 / 0.08);
+  box-shadow: 0 8px 32px rgb(0 0 0 / 0.25);
+}
+#menu-toggle .icon-close { display: none; }
+#menu-toggle[aria-expanded="true"] .icon-open { display: none; }
+#menu-toggle[aria-expanded="true"] .icon-close { display: block; }
+#site-nav a.nav-spy-active {
+  background-color: rgb(241 245 249);
+  color: rgb(217 119 6);
+}
+.dark #site-nav a.nav-spy-active {
+  background-color: rgb(255 255 255 / 0.1);
+  color: rgb(252 211 77);
+}
+
+/* ---- Toggle tema: mostra la luna in light, il sole in dark ---- */
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+.dark .theme-toggle .icon-sun { display: block; }
+.dark .theme-toggle .icon-moon { display: none; }
+
+/* ---- Scroll reveal (GSAP gestisce lo stato iniziale; qui niente fade CSS) ---- */
+.reveal {
+  will-change: transform, opacity;
+}
+
+/* ---- Reveal a tendina per grandi titoli ---- */
+.mask-line {
+  display: block;
+  overflow: hidden;
+}
+.mask-line > .mask-line-inner {
+  display: block;
+  will-change: transform, color;
+}
+
+/* ---- Interattivita: grana minima + spotlight radiale + cursore magnetico ---- */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  opacity: 0.03;
+}
+
+#spotlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 46rem;
+  height: 46rem;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(245 211 154 / 0.14) 0%, rgb(251 191 36 / 0.06) 40%, rgba(255, 255, 255, 0) 70%);
+  opacity: 0;
+}
+.dark #spotlight {
+  background: radial-gradient(circle, rgb(255 205 130 / 0.06) 0%, rgb(251 191 36 / 0.01) 40%, rgba(0, 0, 0, 0) 70%);
+}
+
+/* ---- Barra progress scroll (sostituisce il gradiente) ---- */
+#scroll-progress {
+  background-color: rgb(245 158 11 / 0.9);
+  box-shadow: 0 0 12px rgb(245 158 11 / 0.35);
+}
+.dark #scroll-progress {
+  background-color: rgb(252 211 77 / 0.9);
+  box-shadow: 0 0 12px rgb(252 211 77 / 0.3);
+}
+
+/* ---- Marquee ---- */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 45s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .grain,
+  #spotlight {
+    display: none;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
+

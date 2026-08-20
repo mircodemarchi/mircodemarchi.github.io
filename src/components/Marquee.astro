@@ -1,0 +1,27 @@
+---
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'it' } = Astro.props;
+const { data } = getContent(locale);
+const doubled = [...data.marqueeItems, ...data.marqueeItems];
+---
+
+<div class="relative z-10 overflow-hidden border-y border-slate-200 bg-slate-50 py-5 dark:border-white/10 dark:bg-white/[0.02]">
+  <div class="animate-marquee flex w-max items-center gap-10 whitespace-nowrap">
+    {
+      doubled.map((item) => (
+        <span class="flex items-center gap-10 text-sm font-medium uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+          {item}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="size-3.5 text-amber-500/70 dark:text-amber-400/70">
+            <path d="M12 3v18M3 12h18" />
+          </svg>
+        </span>
+      ))
+    }
+  </div>
+</div>

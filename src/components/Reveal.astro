@@ -1,0 +1,20 @@
+---
+// Wrapper per animazioni di scroll reveal con direzione e velocita'
+interface Props {
+  delay?: number;
+  className?: string;
+  dir?: 'up' | 'down' | 'left' | 'right';
+  rate?: 'fast' | 'normal' | 'slow';
+}
+
+const { delay = 0, className = '', dir = 'up', rate = 'normal' } = Astro.props;
+---
+
+<div
+  class:list={['reveal', className]}
+  data-reveal-delay={delay}
+  data-reveal-dir={dir}
+  data-reveal-rate={rate}
+>
+  <slot />
+</div>

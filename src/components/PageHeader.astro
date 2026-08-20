@@ -1,0 +1,37 @@
+---
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+import Icon from './Icon.astro';
+
+interface Props {
+  eyebrow: string;
+  title: string;
+  text: string;
+  locale?: Locale;
+}
+const { eyebrow, title, text, locale = 'it' } = Astro.props;
+const { t } = getContent(locale);
+---
+
+<section class="relative overflow-hidden pb-16 pt-32 sm:pb-20 sm:pt-40">
+  <div class="container-page">
+    <a
+      href={locale === 'en' ? '/en/' : '/'}
+      class="reveal inline-flex items-center gap-1.5 text-sm text-slate-500 transition hover:text-amber-600 dark:text-slate-400 dark:hover:text-amber-300"
+    >
+      <Icon name="arrow-down" class="size-4 rotate-180" />
+      {t.pageHeader.backHome}
+    </a>
+    <div class="mt-6 max-w-3xl">
+      <p class="eyebrow reveal" data-reveal-dir="left" data-reveal-rate="fast">{eyebrow}</p>
+      <h1 class="mask-line mt-4" data-reveal-dir="left">
+        <span
+          class="mask-line-inner text-balance font-display text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-slate-50"
+        >
+          {title}
+        </span>
+      </h1>
+      <p class="reveal mt-5 text-lg leading-relaxed text-slate-500 dark:text-slate-400">{text}</p>
+    </div>
+  </div>
+</section>

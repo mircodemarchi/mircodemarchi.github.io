@@ -1,0 +1,228 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Reveal from '../components/Reveal.astro';
+import Icon from '../components/Icon.astro';
+import Skills from '../components/Skills.astro';
+import ContactCta from '../components/ContactCta.astro';
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+
+const locale: Locale = 'it';
+const { data, t } = getContent(locale);
+
+const transitionPoints = [
+  {
+    icon: 'target',
+    title: 'Impatto',
+    text: 'Portare le idee dalla ricerca al prodotto, con metodo e risultati concreti.',
+  },
+  {
+    icon: 'users',
+    title: 'Persone',
+    text: 'Coordinare persone con competenze diverse: ascolto, chiarezza, obiettivi comuni.',
+  },
+  {
+    icon: 'map-pin',
+    title: 'Territorio',
+    text: 'Sono cresciuto a Verona: qui studio, lavoro e costruisco relazioni.',
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title="Il mondo aziendale"
+  description="L'esperienza aziendale di Mirco De Marchi: Project Manager in Digital Restaurant, firmware embedded per EDALab e il passaggio dalla ricerca all'azienda."
+>
+  <PageHeader
+    locale={locale}
+    eyebrow="Azienda"
+    title="Dall'accademia all'azienda"
+    text="Il dottorato mi ha dato metodo e profondità. Poi ho scelto di cambiare mondo: la carriera aziendale."
+  />
+
+  <section class="section-pad relative z-10">
+    <div class="container-page">
+      <div class="grid gap-6 md:grid-cols-3">
+        {
+          transitionPoints.map((point, index) => (
+            <Reveal delay={index * 100} rate="fast">
+              <div class="card h-full p-7 transition duration-300 hover:border-amber-400/40">
+                <span class="grid size-12 place-items-center rounded-xl border border-amber-400/40 bg-amber-400/10 text-amber-600 dark:text-amber-300">
+                  <Icon name={point.icon} class="size-6" />
+                </span>
+                <h3 class="mt-5 font-display text-xl font-semibold text-slate-900 dark:text-slate-50">{point.title}</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{point.text}</p>
+              </div>
+            </Reveal>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section id="esperienza" class="section-pad relative z-10">
+    <div class="container-page">
+      <SectionHeading
+        eyebrow="Esperienza"
+        title="Esperienza professionale"
+        text="Dal firmware embedded alla gestione del team."
+      />
+
+      <div class="mt-12 space-y-4">
+        {
+          data.professionalExperience.map((job, index) => (
+            <Reveal delay={(index % 3) * 80} rate="fast">
+              <article
+                class:list={[
+                  'card p-6 transition duration-300 hover:border-amber-400/30',
+                  job.current && 'border-amber-400/40 bg-amber-400/[0.04]',
+                ]}
+              >
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <span class="text-sm font-medium text-amber-600 dark:text-amber-300">{job.period}</span>
+                  <span class="text-sm text-slate-400 dark:text-slate-500">{job.place}</span>
+                  {job.current && (
+                    <span class="rounded-full bg-amber-400/15 px-3 py-0.5 text-xs font-semibold text-amber-600 dark:text-amber-300">
+                      {t.today}
+                    </span>
+                  )}
+                </div>
+                <h3 class="mt-2 font-display text-xl font-semibold text-slate-900 dark:text-slate-100">{job.role}</h3>
+                <ul class="mt-3 space-y-1.5">
+                  {
+                    job.details.map((detail) => (
+                      <li class="flex gap-2 text-sm text-slate-500 dark:text-slate-400">
+                        <Icon name="check" class="mt-1 size-3.5 shrink-0 text-amber-500 dark:text-amber-400" />
+                        {detail}
+                      </li>
+                    ))
+                  }
+                </ul>
+              </article>
+            </Reveal>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad relative z-10">
+    <div class="container-page">
+      <SectionHeading
+        eyebrow="All'estero"
+        title="Esperienza internazionale"
+        text="Sei mesi in Canada, alla University of Waterloo, sull'ottimizzazione delle reti neurali per l'embedded."
+      />
+
+      <Reveal>
+        <article class="card relative mt-12 overflow-hidden p-8 sm:p-10">
+          <div class="absolute -right-16 -top-16 size-48 rounded-full bg-sky-300/20 blur-3xl dark:bg-sky-500/10"></div>
+          <div class="relative flex flex-wrap items-center justify-between gap-6">
+            <div>
+              <p class="text-sm font-medium text-sky-600 dark:text-sky-300">aprile 2024 &mdash; settembre 2024</p>
+              <h3 class="mt-2 font-display text-2xl font-semibold text-slate-900 dark:text-slate-50">
+                Visiting Student &middot; University of Waterloo
+              </h3>
+              <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Ontario, Canada &middot; Supervisor: Hiren Patel</p>
+            </div>
+            <span class="rounded-full border border-sky-400/40 bg-sky-400/10 px-4 py-1.5 text-sm font-medium text-sky-600 dark:text-sky-300">
+              CNN su dispositivi embedded GPU
+            </span>
+          </div>
+        </article>
+      </Reveal>
+    </div>
+  </section>
+
+  <section id="istruzione" class="section-pad relative z-10">
+    <div class="container-page">
+      <SectionHeading
+        eyebrow="Istruzione"
+        title="Le fondamenta"
+        text="Tre titoli universitari e un diploma: il percorso di studi che sta dietro ogni progetto."
+      />
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        {
+          data.education.map((degree, index) => (
+            <Reveal delay={(index % 2) * 100} rate="fast">
+              <article class="card h-full p-7 transition duration-300 hover:border-sky-400/30">
+                <p class="text-sm font-medium text-sky-600 dark:text-sky-300">{degree.period}</p>
+                <h3 class="mt-2 font-display text-xl font-semibold text-slate-900 dark:text-slate-100">{degree.degree}</h3>
+                <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">{degree.place}</p>
+                <p class="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{degree.note}</p>
+                {degree.link && (
+                  <a
+                    href={degree.link}
+                    target="_blank"
+                    rel="noopener"
+                    class="link-underline mt-3 inline-flex items-center gap-1.5 text-sm"
+                  >
+                    Tesi
+                    <Icon name="external" class="size-3.5" />
+                  </a>
+                )}
+              </article>
+            </Reveal>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad relative z-10">
+    <div class="container-page">
+      <SectionHeading
+        eyebrow="Competenze"
+        title="Competenze tecniche"
+        text="Tutto quello che ho imparato, dal basso livello al project management."
+      />
+      <Skills locale={locale} />
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        <Reveal>
+          <div class="card h-full p-7">
+            <h3 class="flex items-center gap-2.5 font-display text-xl font-semibold text-slate-900 dark:text-slate-50">
+              <span class="grid size-10 place-items-center rounded-lg bg-amber-400/10 text-amber-600 dark:text-amber-300">
+                <Icon name="sparkles" class="size-5" />
+              </span>
+              Oltre il codice
+            </h3>
+            <p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+              Cintura nera di judo, praticante da 18 anni: la disciplina del tatami mi ha insegnato la
+              costanza che serve anche in ufficio. Certificazione di primo soccorso e uso del defibrillatore.
+              Patente B.
+            </p>
+          </div>
+        </Reveal>
+        <Reveal delay={100}>
+          <div class="card h-full p-7">
+            <h3 class="flex items-center gap-2.5 font-display text-xl font-semibold text-slate-900 dark:text-slate-50">
+              <span class="grid size-10 place-items-center rounded-lg bg-amber-400/10 text-amber-600 dark:text-amber-300">
+                <Icon name="target" class="size-5" />
+              </span>
+              Dove sono oggi
+            </h3>
+            <p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+              Project Manager in Digital Restaurant, Verona. Il mio lavoro: far funzionare le persone e la
+              tecnologia insieme.
+            </p>
+          </div>
+        </Reveal>
+      </div>
+
+      <div class="reveal mt-10 text-center">
+        <a href="/ricerca" class="btn-ghost">
+          Il capitolo precedente: la ricerca
+          <Icon name="arrow-right" class="size-4" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <ContactCta locale={locale} />
+</BaseLayout>
+

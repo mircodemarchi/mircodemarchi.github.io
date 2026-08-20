@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+---
+
+<BaseLayout
+  locale="it"
+  redirectLanguage={false}
+  noAlternates
+  title="Pagina non trovata"
+  description="La pagina che stai cercando non esiste. Torna alla home di Mirco De Marchi."
+>
+  <section class="relative flex min-h-[100svh] items-center justify-center pb-20 pt-32">
+    <div class="container-page text-center">
+      <div data-lang-block="it">
+        <p class="eyebrow">Errore 404</p>
+        <h1 class="mt-4 font-display text-5xl font-semibold text-slate-900 sm:text-6xl dark:text-slate-50">
+          Questa pagina non esiste
+        </h1>
+        <p class="mx-auto mt-5 max-w-md text-slate-500 dark:text-slate-400">
+          O forse si è spostata. Nel dubbio, si torna sempre alla prima pagina.
+        </p>
+        <div class="mt-8 flex justify-center">
+          <a href="/" class="btn-primary">
+            Torna alla home
+            <Icon name="arrow-right" class="size-4" />
+          </a>
+        </div>
+      </div>
+
+      <div data-lang-block="en" class="hidden">
+        <p class="eyebrow">Error 404</p>
+        <h1 class="mt-4 font-display text-5xl font-semibold text-slate-900 sm:text-6xl dark:text-slate-50">
+          This page does not exist
+        </h1>
+        <p class="mx-auto mt-5 max-w-md text-slate-500 dark:text-slate-400">
+          Or maybe it moved. When in doubt, you can always go back to the first page.
+        </p>
+        <div class="mt-8 flex justify-center">
+          <a href="/en/" class="btn-primary">
+            Back to home
+            <Icon name="arrow-right" class="size-4" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      try {
+        var stored = localStorage.getItem('mdc-lang');
+        var nav = (navigator.language || '').toLowerCase();
+        var lang = stored || (nav.indexOf('en') === 0 ? 'en' : 'it');
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-lang-block]').forEach(function (el) {
+          el.classList.toggle('hidden', el.getAttribute('data-lang-block') !== lang);
+        });
+      } catch (e) {}
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,95 @@
+---
+import { getContent, socials } from '../data/content';
+import type { Locale } from '../data/content';
+import Icon from './Icon.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'it' } = Astro.props;
+const { t } = getContent(locale);
+---
+
+<section class="relative flex min-h-[100svh] items-center overflow-hidden pb-20 pt-32 sm:pt-36">
+  <div class="container-page grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
+    <!-- Testo -->
+    <div>
+      <p class="eyebrow reveal" data-reveal-rate="fast">{t.hero.eyebrow}</p>
+      <h1
+        id="hero-title"
+        class="reveal mt-4 text-balance font-display text-5xl font-semibold leading-[1.05] tracking-tight text-slate-900 sm:text-6xl lg:text-7xl dark:text-slate-50"
+      >
+        Mirco <span class="text-amber-500 dark:text-amber-400">De Marchi</span>
+      </h1>
+      <p
+        class="reveal mt-5 text-sm font-medium uppercase tracking-[0.22em] text-slate-500 sm:text-base dark:text-slate-400"
+        data-reveal-delay="160"
+        data-reveal-rate="fast"
+      >
+        {t.hero.role}
+      </p>
+      <p class="reveal mt-6 max-w-xl text-base leading-relaxed text-slate-500 sm:text-lg dark:text-slate-400" data-reveal-delay="240">
+        {t.hero.intro}
+      </p>
+      <div class="reveal mt-8 flex flex-wrap items-center gap-4" data-reveal-delay="320">
+        <a href="#storia" class="btn-primary">
+          {t.hero.ctaStory}
+          <Icon name="arrow-down" class="size-4" />
+        </a>
+      </div>
+      <div class="reveal mt-10 flex flex-wrap items-center gap-2" data-reveal-delay="400">
+        {
+          socials.map((social) => (
+            <a
+              href={social.href}
+              target={social.href.startsWith('http') ? '_blank' : undefined}
+              rel="noopener"
+              aria-label={social.label}
+              title={social.label}
+              class="grid size-11 place-items-center rounded-xl border border-slate-200 bg-slate-100/60 text-slate-500 transition duration-300 hover:-translate-y-1 hover:border-amber-500 hover:text-amber-600 dark:border-white/10 dark:bg-white/[0.03] dark:text-slate-400 dark:hover:border-amber-400/50 dark:hover:text-amber-300"
+            >
+              <Icon name={social.icon} class="size-5" />
+            </a>
+          ))
+        }
+      </div>
+    </div>
+
+    <!-- Foto -->
+    <div class="relative mx-auto w-full max-w-md lg:max-w-none" data-depth="1.2">
+      <div class="img-zoom-wrap relative overflow-hidden rounded-[2rem] border border-slate-200 shadow-xl shadow-black/20 dark:border-white/10 dark:shadow-black/30">
+        <img
+          src="/me.jpg"
+          alt={t.hero.photoAlt}
+          class="aspect-[4/5] w-full object-cover"
+          width="800"
+          height="1000"
+          loading="eager"
+          fetchpriority="high"
+          data-image-zoom
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+        <div class="absolute inset-x-0 bottom-0 p-6">
+          <p class="font-display text-lg font-semibold text-white">Mirco De Marchi</p>
+          <p class="flex items-center gap-1.5 text-sm text-slate-200 dark:text-slate-300">
+            <Icon name="map-pin" class="size-4 text-amber-400" /> {t.hero.location}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hint di scroll -->
+  <a
+    href="#storia"
+    aria-label={t.hero.scrollAria}
+    class="absolute bottom-6 left-1/2 hidden -translate-x-1/2 text-slate-400 transition hover:text-amber-600 md:block dark:text-slate-500 dark:hover:text-amber-300"
+  >
+    <span class="flex size-12 items-center justify-center rounded-full border border-slate-300 dark:border-white/10">
+      <Icon name="arrow-down" class="size-5 animate-bounce" />
+    </span>
+  </a>
+</section>
+
+

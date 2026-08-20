@@ -1,0 +1,248 @@
+---
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+import Icon from './Icon.astro';
+
+interface Props {
+  path: string;
+  locale?: Locale;
+}
+
+const { path, locale = 'it' } = Astro.props;
+const { t } = getContent(locale);
+
+const isHome = path === '/' || path === '' || path === '/en/' || path === '/en';
+
+const base = locale === 'en' ? '/en' : '';
+
+// Sottomenu sotto "Home": sezioni della homepage
+const sectionLinks = [
+  // { href: `${base}/#storia`, label: t.nav.story },
+  { href: `${base}/#percorso`, label: t.nav.timeline },
+  // { href: `${base}/${locale === 'en' ? '#today' : '#oggi'}`, label: t.nav.today },
+  // { href: `${base}/${locale === 'en' ? '#research' : '#ricerca'}`, label: t.nav.research },
+  // { href: `${base}/${locale === 'en' ? '#publications' : '#pubblicazioni'}`, label: t.nav.publications },
+  { href: `${base}/${locale === 'en' ? '#research' : '#ricerca'}`, label: t.nav.skills },
+  { href: `${base}/#contatti`, label: t.nav.contacts },
+];
+
+// Tasti principali della navbar (senza "La mia storia" e "Contatti")
+const links = [
+  { href: `${base}/ricerca`, label: t.nav.research },
+  { href: `${base}/azienda`, label: t.nav.industry },
+];
+
+const otherLocale: Locale = locale === 'en' ? 'it' : 'en';
+const otherPath =
+  locale === 'en'
+    ? path === '/en/' || path === '/en'
+      ? '/'
+      : path.replace(/^\/en/, '')
+    : path === '/' || path === ''
+      ? '/en/'
+      : `/en${path}`;
+const switchLangLabel = otherLocale === 'en' ? t.nav.switchToEn : t.nav.switchToIt;
+const switchLangCode = otherLocale === 'en' ? 'EN' : 'IT';
+---
+
+<header id="site-nav" class="fixed inset-x-0 top-0 z-50">
+  <nav class="container-page flex h-16 items-center justify-between" aria-label={t.nav.label}>
+    <a href={`${base}/`} class="group flex items-center gap-3" aria-label={t.nav.logo}>
+      <span class="grid size-9 place-items-center rounded-xl border border-amber-400/40 bg-amber-400/10 font-display text-sm font-bold text-amber-500 transition duration-300 group-hover:bg-amber-400 group-hover:text-slate-950 dark:text-amber-400">
+        MD
+      </span>
+      <span class="hidden font-display text-lg font-semibold text-slate-900 sm:block dark:text-slate-100">
+        Mirco De Marchi
+      </span>
+    </a>
+
+    <ul class="hidden items-center gap-1 md:flex">
+      <li class="group relative">
+        <a
+          href={`${base}/`}
+          class:list={[
+            'flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300',
+            isHome
+              ? 'bg-slate-100 text-amber-600 dark:bg-white/10 dark:text-amber-300'
+              : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-slate-100',
+          ]}
+          aria-haspopup="true"
+        >
+          {t.nav.home}
+          <svg
+            viewBox="0 0 24 24"
+            class="size-3.5 transition-transform duration-300 group-hover:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </a>
+
+        <div class="invisible absolute left-0 top-full pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+          <ul class="w-60 rounded-2xl border border-slate-200 bg-white/95 p-2 shadow-xl shadow-slate-900/5 backdrop-blur-lg dark:border-white/10 dark:bg-slate-950/95 dark:shadow-black/40">
+            {
+              sectionLinks.map((link) => (
+                <li>
+                  <a
+                    href={link.href}
+                    class="block rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-amber-600 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-amber-300"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </li>
+      {
+        links.map((link) => {
+          const active = link.href === path;
+          return (
+            <li>
+              <a
+                href={link.href}
+                class:list={[
+                  'rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300',
+                  active
+                    ? 'bg-slate-100 text-amber-600 dark:bg-white/10 dark:text-amber-300'
+                    : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-slate-100',
+                ]}
+              >
+                {link.label}
+              </a>
+            </li>
+          );
+        })
+      }
+      <li class="ml-3 flex items-center gap-2">
+        <button
+          type="button"
+          class="theme-toggle grid size-9 place-items-center rounded-lg border border-slate-200 text-slate-600 transition duration-300 hover:border-amber-500 hover:text-amber-600 dark:border-white/10 dark:text-slate-300 dark:hover:border-amber-400/60 dark:hover:text-amber-300"
+          aria-label={t.nav.toggleTheme}
+          title={t.nav.toggleTheme}
+        >
+          <span class="icon-moon"><Icon name="moon" class="size-4" /></span>
+          <span class="icon-sun"><Icon name="sun" class="size-4" /></span>
+        </button>
+        <a
+          href={otherPath}
+          data-lang-set={otherLocale}
+          aria-label={switchLangLabel}
+          title={switchLangLabel}
+          class="grid h-9 min-w-9 place-items-center rounded-lg border border-slate-200 px-2 text-xs font-bold uppercase tracking-wider text-slate-600 transition duration-300 hover:border-amber-500 hover:text-amber-600 dark:border-white/10 dark:text-slate-300 dark:hover:border-amber-400/60 dark:hover:text-amber-300"
+        >
+          {switchLangCode}
+        </a>
+        <a
+          href="https://www.linkedin.com/in/mirco-de-marchi-03677a184/"
+          target="_blank"
+          rel="noopener"
+          aria-label={t.nav.linkedin}
+          title="LinkedIn"
+          class="grid size-9 place-items-center rounded-lg border border-slate-200 text-slate-600 transition duration-300 hover:border-amber-500 hover:text-amber-600 dark:border-white/10 dark:text-slate-300 dark:hover:border-amber-400/60 dark:hover:text-amber-300"
+        >
+          <Icon name="linkedin" class="size-4" />
+        </a>
+        <a
+          href="mailto:info@mircodemarchi.com"
+          aria-label={t.nav.email}
+          title={t.nav.email}
+          class="grid size-9 place-items-center rounded-lg border border-slate-200 text-slate-600 transition duration-300 hover:border-amber-500 hover:text-amber-600 dark:border-white/10 dark:text-slate-300 dark:hover:border-amber-400/60 dark:hover:text-amber-300"
+        >
+          <Icon name="mail" class="size-4" />
+        </a>
+      </li>
+    </ul>
+
+    <button
+      id="menu-toggle"
+      type="button"
+      class="grid size-10 place-items-center rounded-lg border border-slate-200 text-slate-700 md:hidden dark:border-white/10 dark:text-slate-200"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      aria-label={t.nav.openMenu}
+    >
+      <span class="icon-open"><Icon name="menu" class="size-5" /></span>
+      <span class="icon-close"><Icon name="close" class="size-5" /></span>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white/95 backdrop-blur-lg md:hidden dark:border-white/10 dark:bg-slate-950/95">
+    <ul class="container-page flex flex-col gap-1 py-4">
+      <li>
+        <a
+          href={`${base}/`}
+          class="flex items-center gap-2 rounded-lg px-4 py-3 text-sm font-semibold text-slate-900 transition hover:text-amber-600 dark:text-slate-100 dark:hover:text-amber-300"
+        >
+          {t.nav.home}
+          <Icon name="arrow-down" class="size-3.5 rotate-180" />
+        </a>
+        <ul class="ml-4 mt-1 flex flex-col gap-1 border-l border-slate-200 pl-4 dark:border-white/10">
+          {
+            sectionLinks.map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  class="block rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-amber-600 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-amber-300"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </li>
+      {
+        links.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="block rounded-lg px-4 py-3 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-amber-600 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-amber-300"
+            >
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="container-page flex items-center gap-6 border-t border-slate-200 py-4 dark:border-white/10">
+      <a
+        href={otherPath}
+        data-lang-set={otherLocale}
+        class="flex items-center gap-2 text-sm font-medium text-slate-600 transition hover:text-amber-600 dark:text-slate-300 dark:hover:text-amber-300"
+      >
+        {switchLangCode} &middot; {switchLangLabel}
+      </a>
+      <button
+        type="button"
+        class="theme-toggle flex items-center gap-2 text-sm font-medium text-slate-600 transition hover:text-amber-600 dark:text-slate-300 dark:hover:text-amber-300"
+        aria-label={t.nav.toggleTheme}
+        title={t.nav.toggleTheme}
+      >
+        <span class="icon-moon"><Icon name="moon" class="size-4" /></span>
+        <span class="icon-sun"><Icon name="sun" class="size-4" /></span>
+        <span class="hidden sm:inline">{t.nav.toggleTheme}</span>
+      </button>
+      <a
+        href="https://www.linkedin.com/in/mirco-de-marchi-03677a184/"
+        target="_blank"
+        rel="noopener"
+        class="flex items-center gap-2 text-sm font-medium text-slate-600 transition hover:text-amber-600 dark:text-slate-300 dark:hover:text-amber-300"
+      >
+        <Icon name="linkedin" class="size-4" /> LinkedIn
+      </a>
+      <a
+        href="mailto:info@mircodemarchi.com"
+        class="flex items-center gap-2 text-sm font-medium text-slate-600 transition hover:text-amber-600 dark:text-slate-300 dark:hover:text-amber-300"
+      >
+        <Icon name="mail" class="size-4" /> {t.nav.emailShort}
+      </a>
+    </div>
+  </div>
+</header>

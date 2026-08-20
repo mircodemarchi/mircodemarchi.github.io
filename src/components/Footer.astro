@@ -1,0 +1,21 @@
+---
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'it' } = Astro.props;
+const { t } = getContent(locale);
+const year = new Date().getFullYear();
+const homeHref = locale === 'en' ? '/en/' : '/';
+---
+
+<footer class="relative z-10 border-t border-slate-200 dark:border-white/10">
+  <div class="container-page flex flex-col items-center justify-between gap-4 py-8 text-sm text-slate-500 dark:text-slate-500 sm:flex-row">
+    <p>{t.footer.line.replace('{year}', String(year))}</p>
+    <p class="text-slate-400 dark:text-slate-600">{t.footer.tagline}</p>
+    <a href={homeHref} class="transition hover:text-amber-600 dark:hover:text-amber-300">mircodemarchi.com</a>
+  </div>
+</footer>

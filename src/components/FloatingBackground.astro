@@ -1,0 +1,12 @@
+---
+// Sfondo: tinta piatta (gestita dal CSS body) + una grana quasi impercettibile
+// per dare texture, uno spotlight radiale a bassissima opacita che segue il
+// mouse (animato via GSAP in main.js) e un cursore magnetico minimale.
+// Nessun gradiente fluido, nessun parallasse.
+---
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0">
+  <!-- Grana sottilissima per texture -->
+  <div class="grain"></div>
+  <!-- Bagliore radiale che segue il mouse (GSAP) -->
+  <div id="spotlight"></div>
+</div>

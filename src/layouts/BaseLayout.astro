@@ -1,0 +1,135 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import FloatingBackground from '../components/FloatingBackground.astro';
+import type { Locale } from '../data/content';
+
+interface Props {
+  title: string;
+  description: string;
+  locale?: Locale;
+  /** Disabilita il redirect automatico in base alla lingua di sistema (es. pagina 404) */
+  redirectLanguage?: boolean;
+  /** Salta canonical alternates/hreflang (es. pagina 404) */
+  noAlternates?: boolean;
+}
+
+const { title, description, locale = 'it', redirectLanguage = true, noAlternates = false } = Astro.props;
+const path = Astro.url.pathname;
+const pageTitle = `${title} — Mirco De Marchi`;
+const siteUrl = 'https://mircodemarchi.github.io';
+const canonical = `${siteUrl}${path}`;
+
+const otherLocale = locale === 'en' ? 'it' : 'en';
+const otherPath =
+  locale === 'en'
+    ? path === '/en/' || path === '/en'
+      ? '/'
+      : path.replace(/^\/en/, '')
+    : path === '/' || path === ''
+      ? '/en/'
+      : `/en${path}`;
+const xDefaultPath = locale === 'it' ? path : otherPath;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Mirco De Marchi" />
+    {!noAlternates && <link rel="canonical" href={canonical} />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content="https://mircodemarchi.github.io/me.jpg" />
+    <meta name="twitter:card" content="summary" />
+
+    {!noAlternates && (
+      <>
+        <link rel="alternate" hreflang={locale} href={`${siteUrl}${path}`} />
+        <link rel="alternate" hreflang={otherLocale} href={`${siteUrl}${otherPath}`} />
+        <link rel="alternate" hreflang="x-default" href={`${siteUrl}${xDefaultPath}`} />
+      </>
+    )}
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Inizializza il tema PRIMA del paint, per evitare flash -->
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem('mdc-theme');
+          var dark = stored
+            ? stored === 'dark'
+            : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var root = document.documentElement;
+          root.classList.toggle('dark', dark);
+          root.style.colorScheme = dark ? 'dark' : 'light';
+        } catch (e) {
+          document.documentElement.style.colorScheme = 'light';
+        }
+      })();
+    </script>
+
+    <!-- Rileva la lingua di sistema solo se l'utente non ha scelto (localStorage) -->
+    {redirectLanguage && (
+      <script is:inline>
+        (function () {
+          try {
+            var stored = localStorage.getItem('mdc-lang');
+            if (stored) return;
+            var nav = (navigator.language || '').toLowerCase();
+            var preferred = nav.indexOf('en') === 0 ? 'en' : 'it';
+            var current = document.documentElement.lang || 'it';
+            if (preferred === current) return;
+            var path = location.pathname;
+            var target =
+              preferred === 'en'
+                ? path === '/'
+                  ? '/en/'
+                  : '/en' + path
+                : path === '/en/' || path === '/en'
+                  ? '/'
+                  : path.replace(/^\/en/, '') || '/';
+            location.replace(target + location.search + location.hash);
+          } catch (e) {}
+        })();
+      </script>
+    )}
+  </head>
+  <body class="relative">
+    <div
+      id="scroll-progress"
+      class="fixed inset-x-0 top-0 z-[60] h-0.5 origin-left scale-x-0"
+    ></div>
+
+    <FloatingBackground />
+    <Navbar path={path} locale={locale} />
+
+    <main class="relative z-10">
+      <slot />
+    </main>
+
+    <Footer locale={locale} />
+
+    <script src="/lib/gsap.min.js" is:inline></script>
+    <script src="/lib/ScrollTrigger.min.js" is:inline></script>
+    <script src="/main.js" is:inline></script>
+  </body>
+</html>
+

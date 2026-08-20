@@ -1,0 +1,71 @@
+---
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+import SectionHeading from './SectionHeading.astro';
+import Reveal from './Reveal.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'it' } = Astro.props;
+const { data, t } = getContent(locale);
+
+const tagColors: Record<string, string> = {
+  academia: 'bg-sky-500/15 text-sky-600 dark:text-sky-300',
+  industry: 'bg-amber-400/15 text-amber-600 dark:text-amber-300',
+  roots: 'bg-slate-100 text-slate-600 dark:bg-white/10 dark:text-slate-300',
+};
+---
+
+<section id="percorso" class="section-pad relative z-10">
+  <div class="container-page">
+    <SectionHeading
+      eyebrow={t.timeline.eyebrow}
+      title={t.timeline.title}
+      text={t.timeline.text}
+      center
+    />
+
+    <div class="relative mx-auto mt-16 max-w-3xl">
+      <div class="absolute left-4 top-0 h-full w-px bg-gradient-to-b from-amber-400/60 via-slate-300 to-transparent sm:left-1/2 dark:via-white/15"></div>
+
+      {
+        data.timeline.map((item, index) => {
+          const isLeft = index % 2 === 0;
+          return (
+            <Reveal delay={(index % 2) * 100} dir={isLeft ? 'left' : 'right'}>
+              <div
+                class:list={[
+                  'relative mb-10 pl-12 sm:w-1/2 sm:pl-0',
+                  isLeft ? 'sm:pr-14 sm:text-right' : 'sm:ml-auto sm:pl-14',
+                ]}
+              >
+                <!-- Punto sulla linea -->
+                <span
+                  class:list={[
+                    'absolute top-1.5 h-3.5 w-3.5 rounded-full border-2 border-white bg-amber-400 shadow-[0_0_14px_rgb(251_191_36/0.55)] dark:border-slate-950',
+                    'left-4 -translate-x-1/2',
+                    isLeft ? 'sm:left-auto sm:right-0 sm:translate-x-1/2' : 'sm:left-0 sm:-translate-x-1/2',
+                  ]}
+                ></span>
+
+                <div class="card p-5 sm:p-6">
+                  <div class="flex flex-wrap items-center gap-2.5" class:list={[isLeft ? 'sm:justify-end' : '']}>
+                    <span class="text-xs font-medium uppercase tracking-wider text-amber-600 dark:text-amber-300">{item.period}</span>
+                    <span class:list={['rounded-full px-2.5 py-0.5 text-xs font-semibold', tagColors[item.tag]]}>
+                      {item.tagLabel}
+                    </span>
+                  </div>
+                  <h3 class="mt-3 font-display text-lg font-semibold text-slate-900 dark:text-slate-50">{item.title}</h3>
+                  <p class="mt-1 text-sm font-medium text-slate-500 dark:text-slate-400">{item.place}</p>
+                  <p class="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{item.text}</p>
+                </div>
+              </div>
+            </Reveal>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>

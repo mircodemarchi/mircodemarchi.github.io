@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Marquee from '../components/Marquee.astro';
+import StorySection from '../components/StorySection.astro';
+import Stats from '../components/Stats.astro';
+import Timeline from '../components/Timeline.astro';
+import CurrentRole from '../components/CurrentRole.astro';
+import ResearchAreas from '../components/ResearchAreas.astro';
+import Publications from '../components/Publications.astro';
+import Skills from '../components/Skills.astro';
+import ContactCta from '../components/ContactCta.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+---
+
+<BaseLayout
+  locale="it"
+  title="Mirco De Marchi — Project Manager · PhD in Computer Science"
+  description="Mirco De Marchi: dopo un dottorato in Informatica e 11 pubblicazioni internazionali, oggi è Project Manager. La sua storia, il percorso accademico e quello aziendale."
+>
+  <Hero />
+  <Marquee />
+  <StorySection />
+  <Stats />
+  <Timeline />
+  <CurrentRole />
+  <ResearchAreas />
+
+  <section id="competenze" class="section-pad relative z-10">
+    <div class="container-page">
+      <SectionHeading
+        eyebrow="Competenze"
+        title="Strumenti che uso"
+        text="Dal firmware embedded al project management."
+      />
+      <Skills limit={4} />
+      <div class="reveal mt-10 text-center">
+        <a href="/azienda" class="btn-ghost">
+          Tutte le competenze e l'esperienza aziendale
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pubblicazioni" class="section-pad relative z-10">
+    <div class="container-page">
+      <SectionHeading
+        eyebrow="Pubblicazioni"
+        title="Le più recenti"
+        text="Una selezione dei lavori pubblicati durante il dottorato."
+      />
+      <Publications limit={3} />
+      <div class="reveal mt-10 text-center">
+        <a href="/ricerca" class="btn-ghost">Tutte le pubblicazioni</a>
+      </div>
+    </div>
+  </section>
+
+  <ContactCta />
+</BaseLayout>

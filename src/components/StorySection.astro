@@ -1,0 +1,89 @@
+---
+import { getContent } from '../data/content';
+import type { Locale } from '../data/content';
+import SectionHeading from './SectionHeading.astro';
+import Reveal from './Reveal.astro';
+import Icon from './Icon.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'it' } = Astro.props;
+const { t } = getContent(locale);
+---
+
+<section id="storia" class="section-pad relative z-10">
+  <div class="container-page">
+    <SectionHeading
+      eyebrow={t.story.eyebrow}
+      title={t.story.title}
+      text={t.story.text}
+    />
+
+    <div class="mt-14 grid gap-6 lg:grid-cols-2">
+      <Reveal dir="left">
+        <article class="group card flex h-full flex-col p-8 transition duration-300 hover:border-sky-400/40">
+          <div class="flex items-center justify-between">
+            <span class="grid size-12 place-items-center rounded-xl border border-sky-400/40 bg-sky-400/10 text-sky-600 transition duration-300 group-hover:bg-sky-500 group-hover:text-white dark:text-sky-300 dark:group-hover:bg-sky-400 dark:group-hover:text-slate-950">
+              <Icon name="graduation" class="size-6" />
+            </span>
+            <span class="text-xs font-medium uppercase tracking-wider text-slate-400 dark:text-slate-500">{t.story.academicPeriod}</span>
+          </div>
+          <h3 class="mt-6 font-display text-2xl font-semibold text-slate-900 dark:text-slate-50">{t.story.academicTitle}</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+            {t.story.academicText}
+          </p>
+          <ul class="mt-5 flex-1 space-y-2">
+            {
+              t.story.academicPoints.map((point) => (
+                <li class="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300">
+                  <Icon name="check" class="mt-0.5 size-4 shrink-0 text-sky-500 dark:text-sky-400" />
+                  {point}
+                </li>
+              ))
+            }
+          </ul>
+          <div class="mt-6">
+            <a href={locale === 'en' ? '/en/ricerca' : '/ricerca'} class="btn-ghost hover:border-sky-500 hover:text-sky-600 dark:hover:border-sky-400/60 dark:hover:text-sky-300">
+              {t.story.academicCta}
+              <Icon name="arrow-right" class="size-4" />
+            </a>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal delay={140} dir="right">
+        <article class="group card flex h-full flex-col p-8 transition duration-300 hover:border-amber-400/40">
+          <div class="flex items-center justify-between">
+            <span class="grid size-12 place-items-center rounded-xl border border-amber-400/40 bg-amber-400/10 text-amber-600 transition duration-300 group-hover:bg-amber-400 group-hover:text-slate-950 dark:text-amber-300">
+              <Icon name="briefcase" class="size-6" />
+            </span>
+            <span class="text-xs font-medium uppercase tracking-wider text-slate-400 dark:text-slate-500">{t.story.industryPeriod}</span>
+          </div>
+          <h3 class="mt-6 font-display text-2xl font-semibold text-slate-900 dark:text-slate-50">{t.story.industryTitle}</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+            {t.story.industryText}
+          </p>
+          <ul class="mt-5 flex-1 space-y-2">
+            {
+              t.story.industryPoints.map((point) => (
+                <li class="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300">
+                  <Icon name="check" class="mt-0.5 size-4 shrink-0 text-amber-500 dark:text-amber-400" />
+                  {point}
+                </li>
+              ))
+            }
+          </ul>
+          <div class="mt-6">
+            <a href={locale === 'en' ? '/en/azienda' : '/azienda'} class="btn-ghost">
+              {t.story.industryCta}
+              <Icon name="arrow-right" class="size-4" />
+            </a>
+          </div>
+        </article>
+      </Reveal>
+    </div>
+  </div>
+</section>
+

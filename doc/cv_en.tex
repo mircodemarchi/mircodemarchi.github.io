@@ -1,0 +1,406 @@
+% !TEX encoding = UTF-8
+% !TEX program = pdflatex
+% !TEX spellcheck = en_GB
+
+\documentclass[english,a4paper]{europasscv}
+\usepackage[english]{babel}
+
+\ecvname{Mirco De Marchi}
+\ecvaddress{Verona, Italy}
+\ecvmobile{+39 331 9381162}
+%\ecvtelephone{+353 127 6689}
+%\ecvworkphone{+353 999 888 777}
+\ecvemail{mirco@demarchi.dev mirco.demarchi@univr.it}
+\ecvhomepage{www.demarchi.dev}
+\ecvgithubpage{www.github.com/mircodemarchi}
+%\ecvgitlabpage{www.gitlab.com/mircodemarchi}
+\ecvlinkedinpage{www.linkedin.com/in/mirco-de-marchi-03677a184/}
+\ecvorcid[label, link]{0000-0003-2731-2816}
+%\ecvim{AOL Messenger}{katie.smith}
+%\ecvim{Google Talk}{ksmith}
+\ecvim{Skype}{live:mircodemarchi\_1}
+\ecvim{Telegram}{@mircodemarchi}
+
+
+%\ecvgender{Male}
+\ecvdateofbirth{16 October 1997}
+\ecvnationality{Italy}
+
+% \ecvpicture[width=3.8cm]{picture.jpg}
+
+% \date{}
+
+\begin{document}
+  \begin{europasscv}
+
+  \ecvpersonalinfo
+  
+  %=====================================================================================
+  %================================== RESEARCH ==========================
+  %=====================================================================================
+  \ecvtitle{}{Ph.D. Research Activity}
+  \ecvitem{}{
+  Mirco De Marchi is a 2nd year Ph.D. student at the forefront of research in real-time sensor fusion and human pose estimation on energy-efficient edge devices. His activity takes place at the Department of Engineering for Innovation Medicine, University of Verona, in Parallel Computing laboratory with supervisor prof. Nicola Bombieri. His work focuses on the integration of wearable IMU sensors and camera-based sensors to achieve accurate and real-time tracking of human movements on embedded and low-cost devices.
+  }
+
+  \ecvblueitem{IMU-Camera fusion}{
+  	In the field of human pose estimation, multi-person scenarios encounter several difficulties, especially in situations where remote monitoring, patient training, or tracking an operator near a machine necessitate the ability to distinguish the subject being monitored from others. However, when monitoring is carried out using wearable sensors, identification becomes inherent, and by integrating data from multiple sensor sources, the accuracy of recorded movements can be significantly enhanced.
+  	Therefore, a methodology is currently being developed to track and identify a specific human body within a multi-person motion capture system, employing wearable wireless IMU sensors. This designed method incorporates motion analysis, utilizing both geometric matching models and neural network-based models to achieve its objectives.
+  }
+
+  \ecvblueitem{Telemedicine}{
+  	The need for remote motion analysis to gather clinical data on patients' activities or to activate alarm systems is becoming increasingly urgent, particularly for elderly users or in remote and difficult-to-reach areas. In response to this need, a privacy-aware platform has been developed, which allows for 3D human pose estimation at the edge to effectively detect patient falls. Additionally, the platform enables the real-time transmission of clinically relevant data that can be accessed remotely.
+  	The project has been funded by the Veneto region and the mountain union of Asiago. Its primary objectives are to detect alarm states in elderly individuals and to enhance the analytical data for the rehabilitation of patients with Parkinson's disease or those recovering from a stroke.
+  }
+
+  \ecvblueitem{Industrial safety}{
+  	With the imminent rise of Industry 4.0 and human-machine collaboration, human pose estimation systems are playing a crucial role in tasks such as pose forecasting, collision detection with machinery, and identifying operator danger zones in assembly lines. As a result, multi-camera human pose systems are becoming increasingly popular to tackle the occlusion problem and enhance human pose accuracy.
+  	To meet these demands, a robust multi-person, multi-view human pose tracking system has been developed, ensuring real-time performance on at-the-edge devices. This distributed system was successfully implemented and tested in a real-world scenario at the \href{https://www.icelab.di.univr.it}{I.C.E. laboratory}.
+  }
+
+  \ecvblueitem{Optimization}{
+    Working with resource-constrained, low-cost, and low-energy devices, as well as distributed systems, necessitates the optimization of processes and communication between them. Notably, efforts have been made to optimize convolutional neural networks through pruning and quantization, reducing the computational load of the human pose estimation model. Domain adaptation of the estimated pose with teacher-student architecture at the edge using knowledge distillation and active learning.
+    Additionally, a methodology has been proposed to automate the deployment of nodes in a cluster, enhancing the communication protocol with the ROS interface by utilizing zero-copy techniques. This approach aims to further optimize the overall performance of the system. 
+  }
+
+  %=====================================================================================
+  %================================== Publications ==========================
+  %=====================================================================================
+  \ecvsection{Publications}
+  
+  \ecvblueitem{Submitted}{\textbf{Mirco De Marchi}, Nicola Bombieri. "Orchestration-aware optimization of ROS2 communication protocols", waiting for response from \textit{IEEE Robotics and Automation Letter (RA-L)}, 2023.}
+ 
+  \ecvblueitem{}{Michele Boldo, \textbf{Mirco De Marchi}, Enrico Martini, Stefano Aldegheri, Davide Quaglia, Nicola Bombieri, Franco Fummi. "BeFine: Offloading Real-time Multi-camera 3D Human Pose Estimation on Edge Computing Devices", waiting for response from \textit{IEEE Transactions on Automation Science and Engineering (T-ASE)}, 2023.}
+  
+  \ecvblueitem{Conference}{Michele Boldo, Nicola Bombieri, Stefano Centomo, \textbf{Mirco De Marchi}, Florenc Demrozi, Graziano Pravadelli, Davide Quaglia, Cristian Turetta. "Integrating wearable and camera based monitoring in the digital twin for safety assessment in the Industry 4.0 era", \textit{International Symposium On Leveraging Applications of Formal Methods, Verification and Validation (ISoLA)}, 2022,  \href{https://link.springer.com/chapter/10.1007/978-3-031-19762-8_13}{DOI: 10.1007/978-3-031-19762-8\_13}.}
+  
+  \ecvblueitem{}{Michele Boldo, Nicola Bombieri, \textbf{Mirco De Marchi}, Luca Geretti, Samuele Germiniani and Graziano Pravadelli. "Risk Assessment and Prediction in Human-Robot Interaction Through Assertion Mining and Pose Estimation", \textit{IEEE Latin American Test Symposium (LATS)}, 2022, \href{https://ieeexplore.ieee.org/document/9936899}{DOI: 10.1109/LATS57337.2022.9936899}.}
+  
+  
+  \ecvblueitem{}{Boldo Michele, Martini Enrico, Aldegheri Stefano,\textbf{ De Marchi Mirco}, Vale' Nicola, Filippetti Mirko, Smania Nicola, Bertucco Matteo, Picelli Alessandro, Bombieri Nicola. "Real-time Human Pose Estimation at the Edge for Gait Analysis at a Distance", \textit{International Conference on Distributed Computing in Smart Systems (DCOSS)}, 2022, \href{https://ieeexplore.ieee.org/document/9881695}{DOI: 10.1109/DCOSS54816.2022.00018}.}
+  
+  \ecvblueitem{Journal}{\textbf{De Marchi Mirco}, Lumpp Francesco, Martini Enrico, Boldo Michele, Aldegheri Stefano, Bombieri Nicola. "Efficient ROS-Compliant CPU-iGPU Communication on Embedded Platforms", \textit{Journal of Low Power Electronics and Applications (JLPEA)}, 2021, \href{https://doi.org/10.3390/jlpea11020024}{DOI:10.3390/ jlpea11020024}.}
+
+
+%=====================================================================================
+%================================== RESEARCH EXPERIENCE ==========================
+%=====================================================================================
+
+
+\ecvsection{Research Experience}
+\ecvtitle{6 September 2022}{Presentation and partecipation at LATS conference}
+\ecvitem{}{Presentation of the article titled "Risk Assessment and Prediction in Human-Robot Interaction Through Assertion Mining and Pose Estimation" at \textit{IEEE Latin American Test Symposium (LATS)} conference. Engaging in interventions to gain deeper insights into the most recent advancements and challenges in the realm of electronic testing and design verification.}
+
+%=================================== SUMMER SCHOOL =====================================
+\ecvtitle{3-6 September 2022}{PUMPS+AI Summer School}
+\ecvitem{}{\textbf{Barcelona Supercomputing Center (BSC)}}
+\ecvitem{Activity}{Tools and applications of artificial intelligence and deep learning optimized on GPUs. Optimization strategies and high-level programming models.}
+
+%=================================== Pre-PHD =====================================
+\ecvtitle{December 2021 -- February 2022}{Occasional Freelance Contract}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}
+	\newline \textit{Total grant amount: €3680}
+	\newline Supervisor: Nicola Bombieri}
+\ecvitem{Title}{Development of a ROS library for shared-memory architectures}
+
+
+%=================================== PARCO INTERNSHIP ==================================
+\ecvtitle{February 2021 -- June 2021}{Optimization of Communication Protocols for Heterogeneous Edge Computing Platforms}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}
+	\newline PARCO Lab. (Parallel Computing Laboratory, \href{https://www.di.univr.it/?ent=bibliocr\&id=255\&tipobc=4\&lang=it}{www.di.univr.it/parco}
+	\newline Supervisor: Nicola Bombieri}
+\ecvitem{Research}{Detailed analysis of the overhead introduced by ROS communication in distributed systems with heterogeneous (CPU-iGPU) architectures. Performance analysis on heterogeneous architectures for optimizing convolutional neural networks (CNNs) in relation to the Edge Computing paradigm and ROS compliance.}
+% \ecvitem{Activity}{Optimization of a real-time software platform composed of a recognition system and a Deep Learning (CNN) model, conducted at PARCO (Parallel Computing, \href{https://www.di.univr.it/?ent=bibliocr\&id=255\&tipobc=4\&lang=it}{www.di.univr.it/parco}), a research group at the Department of Computer Science. Integration of ROS communication optimization techniques learned during the research phase into the nodes composing the software platform.}
+\ecvitem{Development}{Acquired skills in optimizing Python and C++ code with Torch and TensorRT. Gained in-depth knowledge of ROS (Robotic Operating System).
+%Usage of advanced recognition libraries and tools, training, and inference of Deep Learning models, including RealSense, TensorRT, Torch, ONNX, TRTPose, TorchVision.
+}
+
+%=================================== EDALab =====================================
+\ecvtitle{January 2020 -- January 2021}{Research Fellowship}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}
+	\newline \textit{Total grant amount: €7000}
+	\newline Supervisor: Graziano Pravadelli}
+\ecvitem{Activity}{Development of a library to integrate artificial intelligence methodologies into BOXIO, an embedded system used by companies and beyond in the IoT and Industry 4.0 world. The activity was carried out in collaboration with EDALab (\href{https://edalab.it}{www.edalab.it}), a local company born as a research spin-off at the Department of Computer Science.}
+\ecvitem{Research}{Investigation and optimization of a low-cost and low-energy solution for the embedded platform BOXIO.}
+\ecvitem{Development}{Acquired low-level programming skills with programming languages such as C and C++, acquired knowledge of embedded protocols including Zigbee, Modbus, UART, SPI, I2C.}
+% \ecvitem{Development}{Usage of tools such as IAR, QtCreator, Yocto, MCUXpresso SDK for embedded software development and cross-compilation.}
+
+
+%================================= DIGITAL RESTAURANT =================================
+\ecvtitle{July 1, 2019 -- September 30, 2019}{Research and Development Collaboration in the Restaurant Industry}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}
+	\newline \textit{Total grant amount: €2500}
+    \newline Supervisor: Nicola Bombieri}
+\ecvitem{Activity}{Research and development at Digital Restaurant (\href{https://www.digitalrestaurant.it}{www.digitalrestaurant.it}) for the creation of an application for the restaurant industry using optimized speech recognition models applied on mobile platforms.}
+\ecvitem{Research}{Analysis of advanced speech recognition models using low-energy edge devices and a distributed infrastructure based on Edge Computing.}
+\ecvitem{Development}{Backend development, particularly RESTful Web API in Python, as an interface for the Android application.}
+% \ecvitem{Development}{Teamwork with Agile methodology, particularly Scrum. Acquired expertise in Android development and application of the latest design patterns and architectural patterns.}
+
+
+%=================================== MENTOS INTERNSHIP ==================================
+\ecvtitle{August 2018 -- May 2019}{Research and Development of a Linux-Like Operating System for Memory Management}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}
+    \newline Supervisor: Graziano Pravadelli}
+\ecvitem{Activity}{Research and development work on a Linux-like operating system for memory management.}
+\ecvitem{Website}{\href{https://mentos-team.github.io/MentOS/}{www.mentos-team.github.io/MentOS/}}
+\ecvitem{Repository}{\href{https://github.com/mentos-team/MentOS}{www.github.com/mentos-team/MentOS}}
+\ecvitem{Research}{Study and in-depth understanding of the memory management in the Linux kernel. Acquired knowledge of the data structures used by the kernel and the functioning of mechanisms such as buddy system, paging, system calls, and process memory layout.}
+\ecvitem{Activity}{Development and implementation of an educational operating system called MentOS, using data structures and mechanisms present in Linux for memory management. The activity was conducted in collaboration with ESD research group (\href{https://www.di.univr.it/?ent=bibliocr\&id=57\&tipobc=4\&lang=it}{www.di.univr.it/esd}).}
+\ecvitem{}{Gained in-depth knowledge of operating system functionality related to CPU interaction, process management, system calls, memory management, and the booting phase. Acquired experience in C programming with Git, GitFlow model, Doxygen.}
+
+%=====================================================================================
+%================================== TEACHING EXPERIENCE ==========================
+%=====================================================================================
+\ecvsection{Teaching Experience}
+
+%=================================== TUTORSHIP =====================================
+\ecvtitle{}{Tutorship Activity Grant}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}}
+
+\ecvitem{October 2022 -- July 2023}{Advanced Computer Architecture, course holder: Nicola Bombieri (grant amount: €560)}
+\ecvitem{March 2022 -- June 2022}{Parallel Programming, course holder: Nicola Bombieri}
+\ecvitem{Activity}{Teaching assistance, support for laboratory lessons, preparation and correction of laboratory exercises. Lecture on advanced zero-copy compatible ROS communication protocols on embedded platforms. }
+
+\ecvitem{October 2020 -- July 2021}{Operating Systems, course holder: Graziano Pravadelli (grant amount: €1200)}
+\ecvitem{Activity}{Conducted an in-depth lecture on deadlock prevention methodologies applied to MentOS. Developed the Banker's Algorithm for deadlock prevention and prepared an automatic correction tool for Operating Systems assignments.}
+
+\ecvitem{October 2020 -- July 2021}{Programming 1, course holder: Nicola Bombieri (grant amount: €1200)}
+\ecvitem{October 2019 -- July 2020}{Programming 1, course holder: Nicola Bombieri (grant amount: €1200)}
+\ecvitem{Activity}{Developed and corrected exercises for the Programming 1 course in C as supplementary practice on an online e-learning platform. Created an automatic exercise grader.}
+
+%=====================================================================================
+%================================== PROFESSIONAL EXPERIENCE ==========================
+%=====================================================================================
+%\ecvsection{Professional Experience}
+
+%================================ ENGINEERING OFFICE INTERNSHIP ==============================
+%\ecvtitle{June 2015 -- July 2015}{Engineering Office Assistant}
+%\ecvitem{}{\textbf{Technology Design}}
+%\ecvitem{Website}{\href{http://www.technologydesign.eu/it/azienda.php?lang=ita}{www.technologydesign.eu/it/azienda.php?lang=ita}}
+%\ecvitem{Activity}{Designed small projects using AutoCad and managed data in Excel spreadsheets.}
+
+%=====================================================================================
+%============================== EDUCATION AND TRAINING ================================
+%=====================================================================================
+
+\ecvsection{Education}
+
+
+%================================== DOCTORAL PROGRAM ==================================
+\ecvtitle{February 2022 -- ongoing}{Doctoral Program in Computer Science}
+\ecvitem{}{\textbf{University of Verona, Department of Engineering for Innovation Medicine}}
+\ecvitem{Website}{\href{https://www.di.univr.it/?ent=iscrizionecs\&cs=635}{https://www.di.univr.it/?ent=iscrizionecs\&cs=635}}
+\ecvitem{Title}{Telemedicine Applied to Motor System Functionality Control in Collaboration with the \textit{Spettabile Reggenza dei Sette Comuni}
+	\newline Supervisor: Nicola Bombieri}
+\ecvitem{Research}{
+	\begin{ecvitemize}
+		\item Efficient and real-time communication methodologies in cyber-physical systems using the ROS standard;
+		\item Privacy-aware multi-person multi-view human pose estimation solutions for telemedicine and safety applications in industrial environments;
+		\item Fusion of wearable IMU sensors with human pose estimation based on camera sensor to improve pose tracking;
+		\item Real-time domain adaptation of a human pose estimation model with teacher-student architecture at the edge using knowledge distillation and active learning;
+	\end{ecvitemize}
+}
+
+%================================== MASTER'S DEGREE ==================================
+\ecvtitle{October 2019 -- October 2021}{Master's Degree in Computer Engineering for Robotics and Smart Industry}
+\ecvitem{}{\textbf{University of Verona, Department of Computer Science}}
+\ecvitem{Website}{\href{http://www.di.univr.it/?ent=cs\&id=417\&tcs=MA}{http://www.di.univr.it/?ent=cs\&id=417\&tcs=MA}}
+\ecvitem{Final Grade}{110/110 with honors (GPA 29.1/30)}
+\ecvitem{Thesis}{Inference of a CNN model exploiting CPU-iGPU communication on an embedded programmable device in a distributed network compliant with ROS (Supervisor: Nicola Bombieri)
+	\begin{ecvitemize}
+		\item Developed a new ROS communication methodology, ROS zero copy, which synergizes with CPU-GPU zero-copy communication, ensuring improved stability of data exchange between nodes in a real-time distributed system;
+		\item Designed an application for the automatic integration of ROS, applying the analyzed techniques;
+		\item Verified the effectiveness of the methodology on a real platform used for tracking human body movements to perform medical and therapeutic analysis in musculoskeletal and neurological contexts;
+	\end{ecvitemize}
+}
+%\ecvitem{Courses}{Embedded and IoT systems design, Advanced computer architecture, Networked embedded and IoT systems, Robot programming and control, Deep Learning, Embedded Operating System, Production Management and Industrial Project, Systems verification and testing, Algorithms, Machine learning and artificial intelligence, Discrete event and hybrid systems, Dynamic systems, Electronic devices and sensors.}
+%\ecvitem{Projects}{
+%	\begin{ecvitemize}
+%		\item Embedded and IoT systems design: VHDL, Verilog, and SystemC project.
+%		\item Advanced computer architecture: Parallel CRC in CUDA and C++ project.
+%		\item Machine learning and artificial intelligence: Pattern Recognition in Python with NumPy and PyTorch.
+%		\item Networked embedded and IoT systems: project with FreeRTOS+NET on NXP board using MCUXpresso SDK and IDE.
+%		\item Deep Learning: Deep Clustering project, developing RNN and Autoencoders in TensorFlow.
+%		\item Hybrid systems: Integration of a C++ Deep Learning library into Ariadne.
+%		\item Electronic Devices and Sensors: Research on MEMS and CMOS-based devices and sensors to combat pandemic propagation.
+%	\end{ecvitemize}
+%}
+
+%================================== BACHELOR'S DEGREE ==================================
+\ecvtitle{October 2016 -- July 2019}{Bachelor's Degree in Computer Science}
+\ecvitem{}{\textbf{University of Verona}\newline Strada le Grazie 15, Verona, Italy}
+\ecvitem{Website}{\href{http://www.di.univr.it/?ent=cs\&id=420\&tcs=N}{www.di.univr.it/?ent=cs\&id=420\&tcs=N}}
+\ecvitem{Course}{L-31}
+\ecvitem{Final Grade}{110/110 with honors (GPA 29.4/30)}
+\ecvitem{Thesis}{The Linux Kernel from the Perspective of Memory Management (Supervisor: Graziano Pravadelli)}
+%\ecvitem{Courses}{C Programming, Java Programming, Software Engineering, Algorithms, Computer Architecture, Operating Systems, Databases, Computer Networks, Network Security, Mathematics, Linear Algebra, Physics, Logic, Probability and Statistics, Signal and Image Processing, Compilers, Programming Languages, Static and Dynamic Systems, Fundamentals of Computer Science.}
+%\ecvitem{Projects}{Throughout the university path, I worked on several projects that developed advanced skills in teamwork and problem-solving, including:
+%	\begin{ecvitemize}
+%		\item Computer Architecture: SIS and Assembly project;
+%		\item Operating Systems: Shell and Syscall project;
+%		\item Software Engineering: Java project with the application of Architectural Patterns and Design Patterns, using Agile development methodology and implementing a graphical interface in Java Swing;
+%		\item Programming Languages and Compilers: Interpreter and parser implementation in Java;
+%		\item Signal and Image Processing: Video stabilization project in Matlab;
+%		\item Network Security: Socket and TCP/UDP communication in Java;
+%	\end{ecvitemize}
+%}
+
+%============================= HIGH SCHOOL DIPLOMA ==================================
+\ecvtitle{September 2010 -- July 2016}{High School Diploma in Applied Sciences}
+\ecvitem{}{\textbf{Liceo delle Scienze Applicate “Istituto Statale Superiore Carlo Anti”}\newline Via Magenta 7B, Villafranca di Verona, Verona, Italy}
+\ecvitem{Final Grade}{100/100}
+%\ecvitem{Subjects}{Mathematics, Italian, History, English, Physics, Chemistry, Computer Science, Philosophy, Physical Education, Art History.}
+
+%=====================================================================================
+%============================== PERSONAL SKILLS ====================================
+%=====================================================================================
+
+\ecvsection{Personal Skills}
+
+%===================================== LANGUAGES =========================================
+\ecvmothertongue{Italian}
+\ecvlanguageheader
+\ecvlanguage{English}{B2}{B2}{B2}{B2}{B2}
+\ecvlanguagefooter
+
+%============================ COMPUTER SKILLS =================================
+%\ecvblueitem{Research Skills}{
+%	\begin{ecvitemize}
+%		\item \textbf{Contributions}
+%		\newline Developed a ROS communication methodology that works in synergy with heterogeneous CPU-GPU platforms based on the zero-copy paradigm.
+%		\newline Automatically integrated ROS starting from the basic functionalities of an application, leveraging advanced communication systems.
+%		\newline Efficient tracking and monitoring of the human body through the processing of heterogeneous data generated by an RGB-D camera.
+%		\item \textbf{Data Analysis}
+%		\newline Analyzed and optimized real-time human pose tracking accuracy on dedicated platforms.
+%		\newline Collected heterogeneous sensory data on the edge using network protocols in the embedded field (Zigbee).
+%		\newline Performed statistical analysis and graphical representations of geographical trajectories.
+%		\item \textbf{Development}
+%		\newline Developed Deep Learning models for Clustering with RNN (Recursive Neural Network) and Autoencoders, using Python and TensorFlow.
+%		\newline Created an efficient C++ Deep Learning library for embedded systems in Edge Computing.
+%		\newline Optimized software platform for heterogeneous embedded systems in C++.
+%		\item \textbf{Artificial Intelligence and Algorithms}
+%		\newline Proficient in artificial intelligence algorithms, including optimization algorithms and backpropagation for neural network training.
+%		\newline Developed Deep Learning models using TensorFlow.
+%		\newline Optimized existing Deep Learning models for low-energy and high-efficiency architectures using Torch, TorchVision, TensorRT, and ONNX.
+%		\newline Efficient neural network inference on Nvidia GPUs and JetPack platforms using cuDNN, TensorRT, and nvinfer.
+%	\end{ecvitemize}
+%}
+%
+%\ecvblueitem{Technical Skills}{
+%	\begin{ecvitemize}
+%		\item \textbf{Programming Languages}
+%		\newline C, C++, Java, Assembly, Matlab, Python, Javascript, NodeJS, SML, Android, Bash.
+%		\item \textbf{Development and Applications}
+%		\newline Android application development.
+%		\newline Linux development of syscalls for process, filesystem, and memory management, including data structures and control such as pipe, fifo, shared memory, semaphores, message queues, and signals.
+%		\newline C implementation of primary memory management algorithms: buddy system, paging, shared memory, and process heap.
+%		\newline Java development of management software using architectural patterns, design patterns, and Java Swing GUI.
+%		\newline Client-Server communication between devices using sockets, TCP, and UDP in Java.
+%		\newline Python development of Web Servers and REST APIs with SQL and NoSQL database interaction (MongoDB) using Flask and NodeJS.
+%		\newline Signal and image processing applications using Matlab, including video stabilization.
+%		\newline C++ development of a controller using the mbed library for controlling a six-step electric motor.
+%		\newline ROS environment development for robot control.
+%		\newline Java development of an interpreter and parser.
+%		\newline Software development for efficient and low-energy AI communication in C++ for edge devices using the Zigbee protocol.
+%		\newline Firmware development for embedded systems, controlling a 3D printer in C and MCUXpresso SDK.
+%		\newline Integration of packages into Linux distributions for embedded systems using Yocto.
+%		\item \textbf{Hardware Description Languages and Firmware Protocols}
+%		\newline VHDL, Verilog, SystemC;
+%		\newline Protocols: Zigbee, Modbus, UART, SPI, I2C;
+%		\item \textbf{Data Management}
+%		\newline CSV, JSON, XML, YAML;
+%		\item \textbf{Databases}
+%		\newline SQL, PostgreSQL, MySQL, Java (JDBC), Python (psycopg2), NodeJS (Express), NoSQL (MongoDB);
+%		\item \textbf{Web}
+%		\newline HTML, CSS, NodeJS, ReactJS, Javascript, Bootstrap, Wordpress;
+%		\item \textbf{Tools}
+%		\newline Atom, Android Studio, Gitkraken, Github, Gitlab, Wireshark, Postman, Eclipse, IntelliJ, CLion, PyCharm, Visual Studio Code, IAR Embedded Workbench, QtCreator, e\textsuperscript{2} Studio, MCUXpresso IDE and SDK;
+%		\item \textbf{Operating Systems}
+%		\newline Linux, MacOS, Ubuntu, and Windows;
+%		\item \textbf{Network Skills}
+%		\newline Information transfer, ISO/OSI model, TCP/IP model, network protocols, internal and external network security;
+%		\item \textbf{Others}
+%		\newline Linux Shell, Bash;
+%		\newline Git, Git-flow;
+%		\newline Formal document writing, including my thesis in \LaTeX;
+%		\newline Photoshop, AutoCad;
+%		\newline Daily use of text editing, spreadsheet, presentation applications, internet browsing, and various applications for image and sound editing;
+%	\end{ecvitemize}
+%}
+
+
+\ecvblueitem{Projects}{
+	\begin{ecvitemize}
+		\item Implementation of primary Linux kernel memory management algorithms: buddy system, paging, shared memory, and process heap;
+		\item Smartphone application and web server backend for speech recognition of clients' order in catering industries; 
+		\item Signal and image processing applications using Matlab, including video stabilization;
+		\item Programming of a micro-controller using the mbed C++ library for controlling a six-step electric motor;
+		\item Software development for efficient and low-energy AI communication in C++ for edge devices using the Zigbee protocol;
+		\item Firmware development for embedded systems, controlling a 3D printer in C and MCUXpresso SDK;
+		\item Efficient C++ Deep Learning library for embedded systems (EdgeLearning).
+		\item Trajectory clustering with unsupervised machine learning methods and deep learning autoencoder models;
+		\item Smartphone and web application for remote monitoring of human activity and risky situations;
+		\item Developed a ROS communication methodology that works in synergy with heterogeneous CPU-GPU platforms based on the zero-copy paradigm with automatic integration of ROS advanced communication protocols;
+		\item Model optimization and efficient neural network inference on Nvidia GPUs and JetPack platforms in C++;
+		\item Collected heterogeneous sensory data on the edge using network protocols in the embedded field for sensor fusion and data augmentation;
+	\end{ecvitemize}
+}
+
+\ecvblueitem{Technical Skills}{
+	\begin{ecvitemize}
+	\item Research: \LaTeX, Overleaf, Scopus, Mendley;
+	\item Deep Learning: TensorFlow, PyTorch, TorchVision, C++ Torch, TensorRT, cuDNN, Nvinfer, ONNX;
+	\item Embedded Platform: NVIDIA Jetson, Raspberry PI, Arduino, PYNQ, Google Coral;
+	\item Firmware: IAR Embedded Compiler,  MCUXpresso SDK, Zigbee, Modbus, UART, SPI, I2C, Yocto;
+	\item Hardware Description: Verilog, VHDL, SystemC;
+	\item Software Engineering: HTML, CSS, NodeJS, ReactJS, Javascript, Bootstrap, Wordpress, SQL ()PostgreSQL, MySQL), NoSQL (MongoDB), Android, Swift, ReactJS Native, Postman;
+	\item Programming Languages: C, C++, Java, Assembly, Matlab, Python, Javascript;
+	\item Others: Git;
+	\end{ecvitemize}
+}
+%============================ COMMUNICATION SKILLS ================================
+%\ecvblueitem{Communication Skills}{
+%	\begin{ecvitemize}
+%		\item Excellent communication skills developed through group projects in university and high school.
+%		%\item Excellent teaching skills gained through Judo training and volunteer work as an animator in church groups.
+%		\item Excellent presentation skills developed through tutoring sessions and various project presentations.
+%	\end{ecvitemize}
+%}
+
+%===================== ORGANIZATIONAL AND MANAGERIAL SKILLS ===========================
+%\ecvblueitem{Organizational and Managerial Skills}{
+%	\begin{ecvitemize}
+%		\item Excellent organizational skills developed through all school and university experiences, especially as a class representative in high school and as a group leader in projects.
+%		\item Ability to work and organize in a company gained through high school internships and, in particular, through the university internship in a company.
+%		\item Excellent group management skills acquired through school, university projects, and internships.
+%		\item Ability to work in stressful situations acquired through activities with non-postponable deadlines.
+%	\end{ecvitemize}
+%}
+
+%============================== DIGITAL SKILLS ====================================
+%\ecvdigitalcompetence{\ecvProficient}{\ecvProficient}{\ecvProficient}{\ecvProficient}{\ecvProficient}
+
+%================================ OTHER SKILLS =================================
+\ecvblueitem{Other Skills}{
+	First aid and automatic defibrillator use certification. Judo black belt: practitioner for 18 years.
+	% \newline Musical instruments: cello, piano.
+}
+\ecvblueitem{Driving License}{B}
+
+  %\ecvsection{Additional information}
+
+%\ecvblueitem{Publications}{\textit{How to do Observations: Borrowing techniques from the Social Sciences to help Participants do Observations in Simulation Exercises}, Coyote EU/CoE Partnership Publication, (2002).}
+
+
+%=====================================================================================
+%=============================== TREATMENT OF DATA ==================================
+%=====================================================================================
+% \ecvsection{Treatment of data}
+\ecvblueitem{}{
+	\textit{I authorize the processing of my personal data in accordance with art. 13 d. lgs. 30 June 2003 nr.196 - "Code on the protection of personal data" and art. 13 GDPR 679/16 - "European Regulation on the protection of personal data".}
+}
+
+  
+  \end{europasscv}
+
+\end{document}
