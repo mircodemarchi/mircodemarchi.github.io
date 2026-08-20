@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://mircodemarchi.github.io',
+  site: 'https://www.mircodemarchi.com',
   output: 'static',
   i18n: {
     defaultLocale: 'it',
