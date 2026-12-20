@@ -146,7 +146,7 @@ export const it: SiteContent = {
     { period: '2019 – 2021', title: 'Le prime collaborazioni con le aziende', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Azienda', text: 'Firmware embedded per l\u2019IoT (BOXIO) e riconoscimento vocale per la ristorazione: la ricerca incontra il prodotto.' },
     { period: '2022 – 2025', title: 'Dottorato in Informatica', place: 'Università di Verona · DIMI', tag: 'academia', tagLabel: 'Accademia', text: 'Argomento di ricerca: Intelligenza Artificiale. Analisi del movimento umano multi-modale per l\u2019edge computing: sensori IMU, stima della posa, telemedicina e sicurezza industriale.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Accademia', text: 'Sei mesi a ottimizzare reti neurali convoluzionali su dispositivi embedded dotati di GPU.' },
-    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Guido un team di 7 persone che ha portato in produzione due prodotti SaaS con IA: Sappylo e Nyxo.' },
+    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Guido un team di 7 persone che sviluppa software con modelli di intelligenza artificiale. In 12 mesi ho portato l\u2019azienda a una nuova infrastruttura, a deploy automatici e alla gestione con Scrum.' },
   ],
 
   researchAreas: [
@@ -320,7 +320,7 @@ export const it: SiteContent = {
       supervisor: 'Nicola Bombieri',
       details: [
         'Analisi del sovraccarico introdotto dalla comunicazione ROS in sistemi distribuiti con architetture eterogenee (CPU-iGPU).',
-        'Ottimizzazione di CNN in relazione al paradigma Edge Computing, con Python, C++, Torch e TensorRT.',
+        'Ottimizzazione di CNN in relazione al paradigma Edge Computing.',
       ],
     },
     {
@@ -330,7 +330,7 @@ export const it: SiteContent = {
       supervisor: 'Graziano Pravadelli',
       details: [
         'Libreria per integrare metodologie di intelligenza artificiale in BOXIO, piattaforma per il mondo IoT e Industria 4.0.',
-        'Programmazione a basso livello in C e C++, protocolli Zigbee, Modbus, UART, SPI, I2C.',
+        'Programmazione a basso livello e protocolli Zigbee, Modbus, UART, SPI, I2C.',
         'Finanziamento: €7.000.',
       ],
     },
@@ -341,7 +341,7 @@ export const it: SiteContent = {
       supervisor: 'Nicola Bombieri',
       details: [
         'Applicazione per la ristorazione con modelli di riconoscimento vocale ottimizzati su smartphone e tablet.',
-        'Sviluppo del backend: RESTful Web API in Python.',
+        'Sviluppo del backend: RESTful Web API.',
         'Finanziamento: €2.500.',
       ],
     },
@@ -353,7 +353,6 @@ export const it: SiteContent = {
       details: [
         'Sviluppo e implementazione di MentOS, sistema operativo educativo per la gestione della memoria.',
         'Buddy system, paginazione, system call, memoria condivisa e heap dei processi.',
-        'Programmazione in C con Git, modello GitFlow e Doxygen.',
       ],
     },
   ],
@@ -381,22 +380,21 @@ export const it: SiteContent = {
       place: 'ADI Labs',
       current: true,
       details: [
-        'Guido un team di 7 persone che sviluppa prodotti SaaS con IA per HoReCa, farmaceutico, RSA e industria alimentare.',
-        'Ho portato in produzione 2 prodotti con IA, pubblicati su App Store e Google Play e usati da clienti paganti: Sappylo da 10 mesi, Nyxo da 8.',
-        'Ho introdotto Scrum e portato il team a rilasci settimanali, fino a 2-3 a settimana.',
-        'Ho guidato il passaggio da prototipo a prodotto vendibile: rilasci automatici (CI/CD), ambienti di test a scaglioni prima della produzione, infrastruttura ottimizzata.',
-        'Ho progettato con il team un\u2019architettura IA a cascata: un modello locale risolve circa il 90% dei casi e un modello via API interviene solo su quelli difficili, abbattendo i costi delle API.',
-        'Sappylo (8 mesi di sviluppo, 3 persone): monitoraggio dei frigoriferi per l\u2019HACCP che compila in automatico il registro delle temperature e segnala porte aperte, spine staccate e guasti prima che la merce vada persa.',
-        'Nyxo (10 mesi di sviluppo, 3 persone part-time): analisi delle spese che classifica in automatico l\u201985% delle voci in fattura e mostra all\u2019attivit\u00e0 dove pu\u00f2 risparmiare.',
+        'Gestione di un team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
+        'In 12 mesi ho portato l\u2019azienda a una nuova infrastruttura, a un framework di sviluppo con deploy automatici e alla gestione dei progetti con Scrum, con rilasci settimanali (fino a 2-3 a settimana).',
+        '2 prodotti SaaS con intelligenza artificiale pubblicati su App Store e Google Play, per HoReCa, farmaceutico, RSA e industria alimentare.',
+        'Progettazione, insieme al team, di un\u2019architettura a cascata: un modello locale risolve circa il 90% dei casi e un modello via API interviene solo su quelli pi\u00f9 difficili, riducendo i costi.',
+        'Monitoraggio dei frigoriferi per l\u2019HACCP: compilazione automatica del registro delle temperature e previsione delle anomalie per evitare la perdita della merce.',
+        'Analisi delle spese delle attivit\u00e0 commerciali: classificazione automatica dell\u201985% delle voci delle fatture.',
       ],
     },
     {
       period: 'settembre 2025 – novembre 2025',
-      role: 'Specialista ROS2, sistemi di visione',
+      role: 'Sviluppo connettore ROS per sistema di visione su scheda NVIDIA',
       place: 'EDALab',
       details: [
-        'Chiamato come specialista ROS su un progetto: connettore ROS2 per un sistema di visione su NVIDIA Jetson che rileva gli oggetti e ne stima la posa.',
-        'Ottimizzazione della pipeline di comunicazione del sistema.',
+        'Sviluppo di un protocollo di comunicazione ROS2 per la piattaforma embedded NVIDIA Jetson.',
+        'Ottimizzazione della pipeline di comunicazione di un sistema ciberfisico di visione per il rilevamento e la stima della posa di oggetti.',
       ],
     },
     {
@@ -405,7 +403,7 @@ export const it: SiteContent = {
       place: 'EDALab',
       details: [
         'Libreria per integrare metodologie di intelligenza artificiale in BOXIO, piattaforma per il mondo IoT e Industria 4.0.',
-        'Programmazione a basso livello in C/C++ e protocolli Zigbee, Modbus, UART, SPI, I2C.',
+        'Programmazione a basso livello e protocolli Zigbee, Modbus, UART, SPI, I2C.',
       ],
     },
     {
@@ -414,7 +412,7 @@ export const it: SiteContent = {
       place: 'Digital Restaurant',
       details: [
         'Applicazione per la ristorazione con modelli di riconoscimento vocale ottimizzati su smartphone e tablet.',
-        'Backend: RESTful Web API in Python.',
+        'Backend: RESTful Web API.',
       ],
     },
     {
@@ -423,7 +421,7 @@ export const it: SiteContent = {
       place: 'Università di Verona, Laboratorio PARCO',
       details: [
         'Ottimizzazione dei protocolli di comunicazione per piattaforme eterogenee di edge computing.',
-        'Python e C++ con Torch e TensorRT; approfondimento di ROS.',
+        'Ottimizzazione di reti neurali per l\u2019inferenza su GPU; approfondimento di ROS.',
       ],
     },
     {
@@ -432,7 +430,6 @@ export const it: SiteContent = {
       place: 'Università di Verona, Laboratorio ESD',
       details: [
         'MentOS: sistema operativo educativo Linux-like per la gestione della memoria.',
-        'C, GitFlow, Doxygen.',
       ],
     },
   ],
@@ -466,12 +463,12 @@ export const it: SiteContent = {
   ],
 
   skillGroups: [
-    { title: 'Gestione', items: ['Guida di team tecnici', 'Scrum', 'Rilasci continui (CI/CD)', 'Da prototipo a prodotto', 'Rapporto con i clienti'] },
-    { title: 'Intelligenza artificiale', items: ['Deep learning', 'Computer vision', 'Stima della posa umana', 'Pruning e quantizzazione', 'Knowledge distillation', 'Apprendimento attivo', 'Modelli locali e via API'] },
-    { title: 'Tecnologie', items: ['Python', 'PyTorch', 'TensorFlow', 'TensorRT', 'ONNX', 'C/C++', 'CUDA', 'NVIDIA Jetson', 'ROS2', 'NestJS', 'Vue.js', 'n8n'] },
+    { title: 'Metodologie', items: ['Scrum', 'Gestione di team', 'Deploy automatici (CI/CD)', 'Da prototipo a prodotto'] },
+    { title: 'Intelligenza artificiale', items: ['Deep learning', 'Reti neurali convoluzionali', 'Computer vision', 'Stima della posa umana', 'Pruning e quantizzazione', 'Knowledge distillation', 'Apprendimento attivo', 'Modelli locali e via API'] },
+    { title: 'Tecnologie', items: ['Edge computing', 'Sistemi embedded e IoT', 'Calcolo parallelo su GPU', 'Sistemi ciberfisici e robotica (ROS)', 'Sistemi distribuiti'] },
   ],
 
-  tools: ['Scrum', 'CI/CD', 'Git'],
+  tools: ['Scrum', 'CI/CD'],
 
   marqueeItems: [
     'Prodotti IA in produzione',
@@ -504,7 +501,7 @@ export const en: SiteContent = {
     { period: '2019 – 2021', title: 'First collaborations with companies', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Industry', text: 'Embedded firmware for IoT (BOXIO) and speech recognition for hospitality: research meets product.' },
     { period: '2022 – 2025', title: 'PhD in Computer Science', place: 'University of Verona · DIMI', tag: 'academia', tagLabel: 'Academia', text: 'Research topic: Artificial Intelligence. Multi-modal human motion analysis for edge computing: IMU sensors, pose estimation, telemedicine, and industrial safety.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Academia', text: 'Six months optimizing convolutional neural networks on GPU-enabled embedded devices.' },
-    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'I lead a 7-person team that shipped two AI SaaS products to production: Sappylo and Nyxo.' },
+    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'I lead a 7-person team building software with artificial intelligence models. In 12 months I moved the company to a new infrastructure, automated deployments, and Scrum.' },
   ],
 
   researchAreas: [
@@ -679,7 +676,7 @@ export const en: SiteContent = {
       supervisor: 'Nicola Bombieri',
       details: [
         'Analysis of the overhead introduced by ROS communication in distributed systems with heterogeneous (CPU-iGPU) architectures.',
-        'CNN optimization in relation to the Edge Computing paradigm, with Python, C++, Torch, and TensorRT.',
+        'CNN optimization in relation to the Edge Computing paradigm.',
       ],
     },
     {
@@ -689,7 +686,7 @@ export const en: SiteContent = {
       supervisor: 'Graziano Pravadelli',
       details: [
         'Library to integrate artificial intelligence methodologies into BOXIO, a platform for the IoT and Industry 4.0 world.',
-        'Low-level programming in C and C++, Zigbee, Modbus, UART, SPI, I2C protocols.',
+        'Low-level programming and Zigbee, Modbus, UART, SPI, I2C protocols.',
         'Funding: €7,000.',
       ],
     },
@@ -700,7 +697,7 @@ export const en: SiteContent = {
       supervisor: 'Nicola Bombieri',
       details: [
         'App for the restaurant industry with speech recognition models optimized for smartphones and tablets.',
-        'Backend development: RESTful Web APIs in Python.',
+        'Backend development: RESTful Web APIs.',
         'Funding: €2,500.',
       ],
     },
@@ -712,7 +709,6 @@ export const en: SiteContent = {
       details: [
         'Development and implementation of MentOS, an educational operating system for memory management.',
         'Buddy system, paging, system calls, shared memory, and process heap.',
-        'C programming with Git, GitFlow model, and Doxygen.',
       ],
     },
   ],
@@ -740,22 +736,21 @@ export const en: SiteContent = {
       place: 'ADI Labs',
       current: true,
       details: [
-        'I lead a 7-person team building AI SaaS products for hospitality, pharma, care homes, and the food industry.',
-        'Shipped 2 AI products to production, published on the App Store and Google Play and used by paying customers: Sappylo for 10 months, Nyxo for 8.',
-        'Introduced Scrum and brought the team to weekly releases, up to 2-3 a week.',
-        'Led the move from prototype to sellable product: automated releases (CI/CD), staged test environments before production, optimized infrastructure.',
-        'Designed with the team a cascading AI architecture: a local model handles about 90% of cases and an API model steps in only for the hard ones, cutting API costs.',
-        'Sappylo (8 months of development, 3 people): fridge monitoring for HACCP food safety that fills in the temperature log automatically and flags open doors, unplugged units, and faults before stock is lost.',
-        'Nyxo (10 months of development, 3 part-time people): spending analytics that automatically classifies 85% of invoice lines and shows businesses where they can save.',
+        'Leading a team of 7 people building software with artificial intelligence models to support business processes.',
+        'In 12 months I moved the company to a new infrastructure, a development framework with automated deployments, and Scrum project management, with weekly releases (up to 2-3 a week).',
+        '2 SaaS products with artificial intelligence published on the App Store and Google Play, for hospitality, pharma, care homes, and the food industry.',
+        'Designed with the team a cascading architecture: a local model handles about 90% of cases and an API model steps in only for the hardest ones, cutting costs.',
+        'Fridge monitoring for HACCP food safety: automatic temperature log and anomaly prediction to prevent stock loss.',
+        'Spending analytics for retail businesses: automatic classification of 85% of invoice lines.',
       ],
     },
     {
       period: 'September 2025 – November 2025',
-      role: 'ROS2 specialist, vision systems',
+      role: 'ROS connector for a vision system on NVIDIA boards',
       place: 'EDALab',
       details: [
-        'Brought in as a ROS specialist on a project: a ROS2 connector for an NVIDIA Jetson vision system that detects objects and estimates their pose.',
-        'Optimization of the system\u2019s communication pipeline.',
+        'Development of a ROS2 communication protocol for the NVIDIA Jetson embedded platform.',
+        'Optimization of the communication pipeline of a cyber-physical vision system for object detection and pose estimation.',
       ],
     },
     {
@@ -764,7 +759,7 @@ export const en: SiteContent = {
       place: 'EDALab',
       details: [
         'Library to integrate AI methodologies into BOXIO, a platform for the IoT and Industry 4.0 world.',
-        'Low-level programming in C/C++ and Zigbee, Modbus, UART, SPI, I2C protocols.',
+        'Low-level programming and Zigbee, Modbus, UART, SPI, I2C protocols.',
       ],
     },
     {
@@ -773,7 +768,7 @@ export const en: SiteContent = {
       place: 'Digital Restaurant',
       details: [
         'App for the restaurant industry with speech recognition models optimized for smartphones and tablets.',
-        'Backend: RESTful Web APIs in Python.',
+        'Backend: RESTful Web APIs.',
       ],
     },
     {
@@ -782,7 +777,7 @@ export const en: SiteContent = {
       place: 'University of Verona, PARCO Laboratory',
       details: [
         'Optimization of communication protocols for heterogeneous edge computing platforms.',
-        'Python and C++ with Torch and TensorRT; in-depth study of ROS.',
+        'Neural network optimization for GPU inference; in-depth study of ROS.',
       ],
     },
     {
@@ -791,7 +786,6 @@ export const en: SiteContent = {
       place: 'University of Verona, ESD Laboratory',
       details: [
         'MentOS: an educational Linux-like operating system for memory management.',
-        'C, GitFlow, Doxygen.',
       ],
     },
   ],
@@ -825,12 +819,12 @@ export const en: SiteContent = {
   ],
 
   skillGroups: [
-    { title: 'Management', items: ['Leading technical teams', 'Scrum', 'Continuous delivery (CI/CD)', 'Prototype to product', 'Customer relations'] },
-    { title: 'Artificial intelligence', items: ['Deep learning', 'Computer vision', 'Human pose estimation', 'Pruning and quantization', 'Knowledge distillation', 'Active learning', 'Local and API models'] },
-    { title: 'Technologies', items: ['Python', 'PyTorch', 'TensorFlow', 'TensorRT', 'ONNX', 'C/C++', 'CUDA', 'NVIDIA Jetson', 'ROS2', 'NestJS', 'Vue.js', 'n8n'] },
+    { title: 'Methodologies', items: ['Scrum', 'Team management', 'Automated deployments (CI/CD)', 'Prototype to product'] },
+    { title: 'Artificial intelligence', items: ['Deep learning', 'Convolutional neural networks', 'Computer vision', 'Human pose estimation', 'Pruning and quantization', 'Knowledge distillation', 'Active learning', 'Local and API models'] },
+    { title: 'Technologies', items: ['Edge computing', 'Embedded systems and IoT', 'GPU parallel computing', 'Cyber-physical systems and robotics (ROS)', 'Distributed systems'] },
   ],
 
-  tools: ['Scrum', 'CI/CD', 'Git'],
+  tools: ['Scrum', 'CI/CD'],
 
   marqueeItems: [
     'AI products in production',
@@ -961,8 +955,8 @@ export const ui: Record<Locale, UiStrings> = {
     },
     hero: {
       eyebrow: 'Ciao, sono',
-      role: 'Technical Project Manager · Prodotti IA · PhD in Intelligenza Artificiale',
-      intro: 'Guido un team che ha portato in produzione due prodotti SaaS con IA. Vengo dalla ricerca sull\u2019ottimizzazione delle reti neurali: so come i modelli funzionano all\u2019interno, e lo uso per costruire prodotti affidabili e sostenibili nei costi.',
+      role: 'Technical Project Manager · PhD in Informatica',
+      intro: 'Sviluppo software con modelli di intelligenza artificiale. In azienda guido un team di 7 persone; durante il dottorato ho studiato e ottimizzato modelli di intelligenza artificiale per dispositivi a basso consumo.',
       ctaStory: 'Scopri la mia storia',
       ctaCv: 'Scarica il CV',
       photoAlt: 'Ritratto di Mirco De Marchi',
@@ -991,7 +985,7 @@ export const ui: Record<Locale, UiStrings> = {
         'Sviluppatore firmware embedded per EDALab (Industria 4.0)',
         'Sviluppo software per Digital Restaurant: riconoscimento vocale e NLP',
         'Progetti finanziati in collaborazione con imprese del territorio',
-        'Oggi: Project Manager in ADI Labs, 2 prodotti SaaS con IA in produzione',
+        'Oggi: Project Manager in ADI Labs, team di 7 persone, framework Scrum',
       ],
       industryCta: 'Scopri il mondo aziendale',
     },
@@ -1002,20 +996,20 @@ export const ui: Record<Locale, UiStrings> = {
     },
     currentRole: {
       eyebrow: 'Oggi',
-      title: 'Prodotti IA, dal prototipo alla produzione',
-      text: 'Dopo il dottorato ho scelto l\u2019azienda. In ADI Labs, a Verona, guido lo sviluppo di prodotti SaaS con IA usati da clienti paganti.',
+      title: 'Project Manager in azienda',
+      text: 'Dopo il dottorato ho scelto la carriera aziendale. Oggi lavoro in ADI Labs, a Verona.',
       period: 'febbraio 2025 — oggi',
       location: 'Verona, Italia',
       descBefore: 'Guido un team di',
       descTeam: '7 persone',
-      descAfter: 'che sviluppa prodotti SaaS con IA per HoReCa, farmaceutico, RSA e industria alimentare.',
-      badges: ['Scrum', 'CI/CD', 'IA in produzione'],
+      descAfter: 'che sviluppa software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
+      badges: ['Scrum', 'CI/CD', 'IA'],
       inBrief: 'In breve',
       summary: [
-        'Sappylo: registro HACCP delle temperature compilato in automatico e allarmi prima che la merce vada persa',
-        'Nyxo: l\u201985% delle voci in fattura classificato in automatico per capire dove risparmiare',
-        'Architettura a cascata: il modello locale risolve circa il 90% dei casi, l\u2019API solo quelli difficili',
-        'Rilasci automatici ogni settimana, fino a 2-3 a settimana',
+        'In 12 mesi: nuova infrastruttura, deploy automatici e gestione con Scrum',
+        'Rilasci settimanali, fino a 2-3 a settimana',
+        'Architettura a cascata: un modello locale risolve circa il 90% dei casi',
+        'Classificazione automatica dell\u201985% delle voci delle fatture',
       ],
     },
     researchAreas: {
@@ -1058,7 +1052,7 @@ export const ui: Record<Locale, UiStrings> = {
     contactCta: {
       eyebrow: 'Contatti',
       title: 'Scrivimi',
-      text: 'Cerchi un project manager o un ingegnere che porti l\u2019IA dal prototipo alla produzione? Oppure vuoi portare l\u2019IA nella tua azienda o nella tua scuola? Scrivimi, rispondo volentieri.',
+      text: 'Cerchi un project manager con un dottorato in Informatica? Oppure vuoi portare l\u2019IA nella tua azienda o nella tua scuola? Scrivimi, rispondo volentieri.',
       emailCta: "Scrivimi un'email",
       cvCta: 'Scarica il CV',
     },
@@ -1098,8 +1092,8 @@ export const ui: Record<Locale, UiStrings> = {
     },
     hero: {
       eyebrow: "Hi, I'm",
-      role: 'Technical Project Manager · AI products · PhD in Artificial Intelligence',
-      intro: 'I lead a team that shipped two AI SaaS products to production. My background is research on neural network optimization: I know how models work inside, and I use it to build products that are reliable and affordable to run.',
+      role: 'Technical Project Manager · PhD in Computer Science',
+      intro: 'I build software with artificial intelligence models. In industry I lead a 7-person team; during my PhD I studied and optimized artificial intelligence models for low-power devices.',
       ctaStory: 'Discover my story',
       ctaCv: 'Download my CV (Italian)',
       photoAlt: 'Portrait of Mirco De Marchi',
@@ -1128,7 +1122,7 @@ export const ui: Record<Locale, UiStrings> = {
         'Embedded firmware developer for EDALab (BOXIO, Industry 4.0)',
         'Software development for Digital Restaurant: speech recognition',
         'Funded projects in collaboration with local companies',
-        'Today: Project Manager at ADI Labs, 2 AI SaaS products in production',
+        'Today: Project Manager at ADI Labs, team of 7 people, Scrum framework',
       ],
       industryCta: 'Explore the corporate world',
     },
@@ -1139,20 +1133,20 @@ export const ui: Record<Locale, UiStrings> = {
     },
     currentRole: {
       eyebrow: 'Today',
-      title: 'AI products, from prototype to production',
-      text: 'After my PhD I chose industry. At ADI Labs in Verona I lead the development of AI SaaS products used by paying customers.',
+      title: 'Project Manager in industry',
+      text: 'After my PhD I chose a corporate career. Today I work at ADI Labs in Verona.',
       period: 'February 2025 — today',
       location: 'Verona, Italy',
       descBefore: 'I lead a team of',
       descTeam: '7 people',
-      descAfter: 'building AI SaaS products for hospitality, pharma, care homes, and the food industry.',
-      badges: ['Scrum', 'CI/CD', 'AI in production'],
+      descAfter: 'building software with artificial intelligence models to support business processes.',
+      badges: ['Scrum', 'CI/CD', 'AI'],
       inBrief: 'In short',
       summary: [
-        'Sappylo: HACCP temperature log filled in automatically, and alerts before stock is lost',
-        'Nyxo: 85% of invoice lines classified automatically to show where to save',
-        'Cascading architecture: the local model handles about 90% of cases, the API only the hard ones',
-        'Automated weekly releases, up to 2-3 a week',
+        'In 12 months: new infrastructure, automated deployments, and Scrum',
+        'Weekly releases, up to 2-3 a week',
+        'Cascading architecture: a local model handles about 90% of cases',
+        'Automatic classification of 85% of invoice lines',
       ],
     },
     researchAreas: {
@@ -1195,7 +1189,7 @@ export const ui: Record<Locale, UiStrings> = {
     contactCta: {
       eyebrow: 'Contact',
       title: "Let's talk?",
-      text: "Looking for a project manager or engineer who takes AI from prototype to production? Or want to bring AI to your company or school? Write to me, I'll be happy to answer.",
+      text: "Looking for a project manager with a PhD in Computer Science? Or want to bring AI to your company or school? Write to me, I'll be happy to answer.",
       emailCta: 'Email me',
       cvCta: 'Download my CV (Italian)',
     },

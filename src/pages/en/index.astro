@@ -19,8 +19,8 @@ const locale: Locale = 'en';
 
 <BaseLayout
   locale={locale}
-  title="Technical Project Manager · AI products · PhD in Artificial Intelligence"
-  description="Mirco De Marchi, Technical Project Manager in Verona with a PhD in artificial intelligence: he leads a team that shipped two AI SaaS products to production. 11 publications, 182 citations."
+  title="Technical Project Manager · PhD in Computer Science"
+  description="Mirco De Marchi, Technical Project Manager in Verona with a PhD in Computer Science: he leads a 7-person team building software with artificial intelligence models. 11 publications, 182 citations."
 >
   <Hero locale={locale} />
   <Marquee locale={locale} />
@@ -35,10 +35,10 @@ const locale: Locale = 'en';
     <div class="container-page">
       <SectionHeading
         eyebrow="Publications"
-        title="The latest"
-        text="A selection of the works published during the PhD."
+        title="Most cited"
+        text="The PhD works with the most citations."
       />
-      <Publications limit={3} locale={locale} />
+      <Publications limit={3} titles={['BeFine', 'Enhancing Safety and Privacy', 'Integrating wearable']} locale={locale} />
       <div class="reveal mt-10 text-center">
         <a href="/en/ricerca" class="btn-ghost">All publications</a>
       </div>

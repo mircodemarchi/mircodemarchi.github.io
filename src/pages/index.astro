@@ -16,8 +16,8 @@ import SectionHeading from '../components/SectionHeading.astro';
 
 <BaseLayout
   locale="it"
-  title="Technical Project Manager · Prodotti IA · PhD in Intelligenza Artificiale"
-  description="Mirco De Marchi, Technical Project Manager a Verona con dottorato in intelligenza artificiale: guida un team che ha portato in produzione due prodotti SaaS con IA. 11 pubblicazioni, 182 citazioni."
+  title="Technical Project Manager · PhD in Informatica"
+  description="Mirco De Marchi, Technical Project Manager a Verona con dottorato di ricerca in Informatica: guida un team di 7 persone che sviluppa software con modelli di intelligenza artificiale. 11 pubblicazioni, 182 citazioni."
 >
   <Hero />
   <Marquee />
@@ -48,10 +48,10 @@ import SectionHeading from '../components/SectionHeading.astro';
     <div class="container-page">
       <SectionHeading
         eyebrow="Pubblicazioni"
-        title="Le più recenti"
-        text="Una selezione dei lavori pubblicati durante il dottorato."
+        title="Le più citate"
+        text="I lavori del dottorato con più citazioni."
       />
-      <Publications limit={3} />
+      <Publications limit={3} titles={['BeFine', 'Enhancing Safety and Privacy', 'Integrating wearable']} />
       <div class="reveal mt-10 text-center">
         <a href="/ricerca" class="btn-ghost">Tutte le pubblicazioni</a>
       </div>

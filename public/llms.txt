@@ -1,12 +1,12 @@
 # Mirco De Marchi
 
-> Technical Project Manager a Verona con dottorato di ricerca in intelligenza artificiale (Università di Verona, 2025). Guida in ADI Labs un team di 7 persone che ha portato in produzione due prodotti SaaS con IA. Viene dalla ricerca sull'ottimizzazione delle reti neurali per dispositivi a basso consumo. Tiene corsi sull'IA per scuole e aziende.
+> Technical Project Manager a Verona con dottorato di ricerca in Informatica (Università di Verona, 2025). Sviluppa software con modelli di intelligenza artificiale: in ADI Labs guida un team di 7 persone e durante il dottorato ha studiato e ottimizzato modelli di intelligenza artificiale per dispositivi a basso consumo. Tiene corsi sull'intelligenza artificiale per scuole e aziende.
 
 ## Esperienza
 
-- Project Manager, ADI Labs, Verona (febbraio 2025 – oggi): team di 7 persone, Scrum, rilasci settimanali con CI/CD. Prodotti: Sappylo (monitoraggio dei frigoriferi per l'HACCP, in produzione da 10 mesi) e Nyxo (analisi delle spese, classifica in automatico l'85% delle voci in fattura, in produzione da 8 mesi). Architettura IA a cascata: un modello locale risolve circa il 90% dei casi, un modello via API solo quelli difficili.
-- Ricercatore in intelligenza artificiale (dottorato), Università di Verona (2022 – 2025): stima della posa umana in tempo reale su dispositivi edge, pruning, quantizzazione, knowledge distillation, apprendimento attivo, fusione di sensori indossabili e telecamere. Visiting researcher alla University of Waterloo (2024).
-- Docente di corsi di orientamento sull'IA, Università di Verona, Progetto Scoperta (2025 – oggi); tutor didattico universitario (2019 – 2024).
+- Project Manager, ADI Labs, Verona (febbraio 2025 – oggi): team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali. In 12 mesi ha portato l'azienda a una nuova infrastruttura, a un framework di sviluppo con deploy automatici e alla gestione dei progetti con Scrum. Architettura a cascata in cui un modello locale risolve circa il 90% dei casi; classificazione automatica dell'85% delle voci delle fatture.
+- Dottorato di ricerca in Informatica, Università di Verona (2022 – 2025), argomento di ricerca: intelligenza artificiale. Ottimizzazione di modelli (pruning, quantizzazione, knowledge distillation), stima della posa umana su dispositivi edge, fusione di sensori indossabili e telecamere. Visiting student alla University of Waterloo (2024).
+- Docente di corsi di orientamento sull'intelligenza artificiale, Università di Verona, Progetto Scoperta (2025 – oggi); tutor didattico universitario (2019 – 2024).
 
 ## Ricerca
 
@@ -18,7 +18,7 @@
 - [Home](https://www.mircodemarchi.com/): profilo e ruolo attuale
 - [Azienda](https://www.mircodemarchi.com/azienda): esperienza professionale e competenze
 - [Ricerca](https://www.mircodemarchi.com/ricerca): pubblicazioni e attività di ricerca
-- [Servizi](https://www.mircodemarchi.com/servizi): formazione e consulenza sull'IA
+- [Servizi](https://www.mircodemarchi.com/servizi): formazione e consulenza sull'intelligenza artificiale
 - [CV in PDF](https://www.mircodemarchi.com/cv/cv-mirco-de-marchi.pdf)
 - [English version](https://www.mircodemarchi.com/en/)
 
