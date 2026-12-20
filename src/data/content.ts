@@ -144,7 +144,7 @@ export const it: SiteContent = {
     { period: '2016 – 2019', title: 'Laurea Triennale in Informatica', place: 'Università di Verona', tag: 'academia', tagLabel: 'Accademia', text: '110/110 con lode. Tesi sul kernel Linux: la gestione della memoria.' },
     { period: '2019 – 2021', title: 'Laurea Magistrale in Computer Engineering for Robotics and Smart Industries', place: 'Università di Verona', tag: 'academia', tagLabel: 'Accademia', text: '110/110 con lode (GPA 29,1/30). Tesi sui protocolli di comunicazione ROS CPU-iGPU.' },
     { period: '2019 – 2021', title: 'Le prime collaborazioni con le aziende', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Azienda', text: 'Firmware embedded per l\u2019IoT (BOXIO) e riconoscimento vocale per la ristorazione: la ricerca incontra il prodotto.' },
-    { period: '2022 – 2025', title: 'Dottorato in Informatica', place: 'Università di Verona · DIMI', tag: 'academia', tagLabel: 'Accademia', text: 'Analisi del movimento umano multi-modale per l\u2019edge computing: sensori IMU, stima della posa, telemedicina e sicurezza industriale.' },
+    { period: '2022 – 2025', title: 'Dottorato in Informatica', place: 'Università di Verona · DIMI', tag: 'academia', tagLabel: 'Accademia', text: 'Argomento di ricerca: Intelligenza Artificiale. Analisi del movimento umano multi-modale per l\u2019edge computing: sensori IMU, stima della posa, telemedicina e sicurezza industriale.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Accademia', text: 'Sei mesi a ottimizzare reti neurali convoluzionali su dispositivi embedded dotati di GPU.' },
     { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Dopo il dottorato, la carriera in un\u2019azienda piccola: oggi guido un team di 7 persone nel software con AI per le aziende.' },
   ],
@@ -360,9 +360,10 @@ export const it: SiteContent = {
 
   teaching: [
     { period: 'aprile – maggio 2026', course: 'Programmazione di sistemi ciberfisici (2^ ed.)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
-    { period: 'aprile – maggio 2026', course: 'Interazione efficace con l\u2019AI (2^ ed.)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
+    { period: 'maggio – giugno 2026', course: 'Interazione efficace con l\u2019AI (2^ ed., riservata)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) riservato agli studenti dell\u2019Istituto Dal Cero di San Bonifacio.' },
+    { period: 'aprile – maggio 2026', course: 'Interazione efficace con l\u2019AI (2^ ed., libera)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) aperto a tutti gli studenti delle scuole secondarie della provincia di Verona.' },
     { period: 'aprile – maggio 2025', course: 'Programmazione di sistemi ciberfisici', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
-    { period: 'aprile – maggio 2025', course: 'Interazione efficace con l\u2019AI', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
+    { period: 'aprile – maggio 2025', course: 'Interazione efficace con l\u2019AI (1^ ed., libera)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) aperto a tutti gli studenti delle scuole secondarie della provincia di Verona.' },
     { period: 'febbraio 2023 – luglio 2024', course: 'Linguaggi e strumenti di programmazione con laboratorio', place: 'Università di Verona', note: 'Responsabile del corso: Nicola Bombieri · €840' },
     { period: 'ottobre 2023 – febbraio 2024', course: 'Advanced Computer Architecture', place: 'Università di Verona', note: 'Responsabile del corso: Nicola Bombieri · €560' },
     { period: 'ottobre 2022 – luglio 2023', course: 'Advanced Computer Architecture', place: 'Università di Verona', note: 'Responsabile del corso: Nicola Bombieri · €560' },
@@ -436,7 +437,7 @@ export const it: SiteContent = {
       period: 'febbraio 2022 – maggio 2025',
       degree: 'Dottorato in Informatica',
       place: 'Università di Verona, Dipartimento di Ingegneria per la Medicina di Innovazione',
-      note: 'Titolo: “On the Multi-Modal Human Motion Analysis for Edge Computing”. Supervisore: Nicola Bombieri.',
+      note: 'Argomento di ricerca: Intelligenza Artificiale. Titolo: “On the Multi-Modal Human Motion Analysis for Edge Computing”. Supervisore: Nicola Bombieri.',
       link: 'https://hdl.handle.net/20.500.14242/208364',
     },
     {
@@ -504,7 +505,7 @@ export const en: SiteContent = {
     { period: '2016 – 2019', title: "Bachelor's Degree in Computer Science", place: 'University of Verona', tag: 'academia', tagLabel: 'Academia', text: '110/110 with honors. Thesis on the Linux kernel: memory management.' },
     { period: '2019 – 2021', title: "Master's Degree in Computer Engineering for Robotics and Smart Industries", place: 'University of Verona', tag: 'academia', tagLabel: 'Academia', text: '110/110 with honors (GPA 29.1/30). Thesis on CPU-iGPU ROS communication protocols.' },
     { period: '2019 – 2021', title: 'First collaborations with companies', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Industry', text: 'Embedded firmware for IoT (BOXIO) and speech recognition for hospitality: research meets product.' },
-    { period: '2022 – 2025', title: 'PhD in Computer Science', place: 'University of Verona · DIMI', tag: 'academia', tagLabel: 'Academia', text: 'Multi-modal human motion analysis for edge computing: IMU sensors, pose estimation, telemedicine, and industrial safety.' },
+    { period: '2022 – 2025', title: 'PhD in Computer Science', place: 'University of Verona · DIMI', tag: 'academia', tagLabel: 'Academia', text: 'Research topic: Artificial Intelligence. Multi-modal human motion analysis for edge computing: IMU sensors, pose estimation, telemedicine, and industrial safety.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Academia', text: 'Six months optimizing convolutional neural networks on GPU-enabled embedded devices.' },
     { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'After the PhD, a career in a small company: today I lead a 7-person team building AI software for companies.' },
   ],
@@ -721,9 +722,10 @@ export const en: SiteContent = {
 
   teaching: [
     { period: 'April – May 2026', course: 'Programming of cyber-physical systems (2nd ed.)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
-    { period: 'April – May 2026', course: 'Effective interaction with AI (2nd ed.)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
+    { period: 'May – June 2026', course: 'Effective interaction with AI (2nd ed., dedicated)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for the students of the Dal Cero Institute in San Bonifacio.' },
+    { period: 'April – May 2026', course: 'Effective interaction with AI (2nd ed., open)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) open to all secondary school students in the province of Verona.' },
     { period: 'April – May 2025', course: 'Programming of cyber-physical systems', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
-    { period: 'April – May 2025', course: 'Effective interaction with AI', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
+    { period: 'April – May 2025', course: 'Effective interaction with AI (1st ed., open)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) open to all secondary school students in the province of Verona.' },
     { period: 'February 2023 – July 2024', course: 'Programming languages and tools with laboratory', place: 'University of Verona', note: 'Course holder: Nicola Bombieri · €840' },
     { period: 'October 2023 – February 2024', course: 'Advanced Computer Architecture', place: 'University of Verona', note: 'Course holder: Nicola Bombieri · €560' },
     { period: 'October 2022 – July 2023', course: 'Advanced Computer Architecture', place: 'University of Verona', note: 'Course holder: Nicola Bombieri · €560' },
@@ -797,7 +799,7 @@ export const en: SiteContent = {
       period: 'February 2022 – May 2025',
       degree: 'PhD in Computer Science',
       place: 'University of Verona, Department of Engineering for Innovation Medicine',
-      note: 'Title: “On the Multi-Modal Human Motion Analysis for Edge Computing”. Supervisor: Nicola Bombieri.',
+      note: 'Research topic: Artificial Intelligence. Title: “On the Multi-Modal Human Motion Analysis for Edge Computing”. Supervisor: Nicola Bombieri.',
       link: 'https://hdl.handle.net/20.500.14242/208364',
     },
     {
@@ -865,6 +867,7 @@ export interface UiStrings {
     publications: string;
     skills: string;
     contacts: string;
+    services: string;
     logo: string;
     linkedin: string;
     email: string;
@@ -915,6 +918,13 @@ export interface UiStrings {
     summary: string[];
   };
   researchAreas: { eyebrow: string; title: string; text: string; linkLabel: string };
+  services: {
+    eyebrow: string;
+    title: string;
+    text: string;
+    items: { icon: string; title: string; text: string; points: string[] }[];
+    cta: string;
+  };
   publications: { firstAuthor: string; read: string };
   skills: { toolsHeading: string };
   contactCta: { eyebrow: string; title: string; text: string; emailCta: string };
@@ -936,6 +946,7 @@ export const ui: Record<Locale, UiStrings> = {
       publications: 'Pubblicazioni',
       skills: 'Competenze',
       contacts: 'Contatti',
+      services: 'Servizi',
       logo: 'Torna alla home',
       linkedin: 'Profilo LinkedIn',
       email: "Scrivimi un'email",
@@ -952,7 +963,7 @@ export const ui: Record<Locale, UiStrings> = {
     },
     hero: {
       eyebrow: 'Ciao, sono',
-      role: 'Project Manager · PhD in Computer Science · AI & Edge Computing',
+      role: 'Project Manager · PhD in Computer Science · Consulenza e formazione IA',
       intro: 'Dopo un dottorato e pubblicazioni internazionali, oggi guido un team in azienda. La ricerca resta, cambia il contesto.',
       ctaStory: 'Scopri la mia storia',
       photoAlt: 'Ritratto di Mirco De Marchi',
@@ -1014,12 +1025,40 @@ export const ui: Record<Locale, UiStrings> = {
       text: 'Analizzare il movimento delle persone con i sensori e riuscirci in tempo reale su dispositivi a basso consumo.',
       linkLabel: 'Tutte le pubblicazioni e l\u2019esperienza di ricerca',
     },
+    services: {
+      eyebrow: 'Servizi',
+      title: 'Consulenza e formazione sull\u2019IA',
+      text: 'Porto in azienda e a scuola quello che ho imparato tra ricerca e progetti reali: usare l\u2019intelligenza artificiale con metodo, in sicurezza e con spirito critico.',
+      items: [
+        {
+          icon: 'briefcase',
+          title: 'Consulenza informatica per l\u2019IA',
+          text: 'Aiuto le aziende a capire dove l\u2019IA serve davvero e a portarla nel lavoro di ogni giorno.',
+          points: [
+            'Analisi dei processi e dei casi d\u2019uso',
+            'Scelta degli strumenti e protezione dei dati',
+            'Agenti, automazioni e collegamenti con gli strumenti aziendali',
+          ],
+        },
+        {
+          icon: 'graduation',
+          title: 'Formazione sull\u2019IA',
+          text: 'Corsi pratici, con demo dal vivo e laboratori sui problemi reali di chi partecipa.',
+          points: [
+            'Aziende: corso rapido per titolari e percorso completo a moduli',
+            'Scuole: uso consapevole dell\u2019IA e pensiero critico',
+            'Corsi di orientamento per l\u2019Università di Verona',
+          ],
+        },
+      ],
+      cta: 'Parliamone',
+    },
     publications: { firstAuthor: 'primo autore', read: 'Leggi' },
     skills: { toolsHeading: 'Strumenti e metodi' },
     contactCta: {
       eyebrow: 'Contatti',
       title: 'Scrivimi',
-      text: 'Vuoi conoscere il mio percorso? Scrivimi, rispondo volentieri.',
+      text: 'Vuoi conoscere il mio percorso, o portare l\u2019IA nella tua azienda o nella tua scuola? Scrivimi, rispondo volentieri.',
       emailCta: "Scrivimi un'email",
     },
     pageHeader: { backHome: 'Torna alla home' },
@@ -1040,6 +1079,7 @@ export const ui: Record<Locale, UiStrings> = {
       publications: 'Publications',
       skills: 'Skills',
       contacts: 'Contact',
+      services: 'Services',
       logo: 'Back to home',
       linkedin: 'LinkedIn profile',
       email: 'Email me',
@@ -1056,7 +1096,7 @@ export const ui: Record<Locale, UiStrings> = {
     },
     hero: {
       eyebrow: "Hi, I'm",
-      role: 'Project Manager · PhD in Computer Science · AI & Edge Computing',
+      role: 'Project Manager · PhD in Computer Science · AI consulting & training',
       intro: 'After a PhD and eleven publications, today I lead a team in industry. The research stays; the context changes.',
       ctaStory: 'Discover my story',
       photoAlt: 'Portrait of Mirco De Marchi',
@@ -1118,12 +1158,40 @@ export const ui: Record<Locale, UiStrings> = {
       text: 'Understanding human motion with sensors and running it in real time on low-power devices.',
       linkLabel: 'All publications and research experience',
     },
+    services: {
+      eyebrow: 'Services',
+      title: 'AI consulting and training',
+      text: 'I bring what I learned between research and real projects to companies and schools: using artificial intelligence with method, safely, and with a critical mind.',
+      items: [
+        {
+          icon: 'briefcase',
+          title: 'IT consulting for AI',
+          text: 'I help companies understand where AI really helps and bring it into everyday work.',
+          points: [
+            'Analysis of processes and use cases',
+            'Choice of tools and data protection',
+            'Agents, automations, and integrations with company tools',
+          ],
+        },
+        {
+          icon: 'graduation',
+          title: 'AI training',
+          text: 'Hands-on courses with live demos and labs on the participants\u2019 real problems.',
+          points: [
+            'Companies: short course for owners and full modular program',
+            'Schools: conscious use of AI and critical thinking',
+            'Outreach courses for the University of Verona',
+          ],
+        },
+      ],
+      cta: "Let's talk",
+    },
     publications: { firstAuthor: 'first author', read: 'Read' },
     skills: { toolsHeading: 'Tools and methods' },
     contactCta: {
       eyebrow: 'Contact',
       title: "Let's talk?",
-      text: "Want to know my journey? Write to me, I'll be happy to answer.",
+      text: "Want to know my journey, or bring AI to your company or school? Write to me, I'll be happy to answer.",
       emailCta: 'Email me',
     },
     pageHeader: { backHome: 'Back to home' },

@@ -10,6 +10,7 @@ import ResearchAreas from '../../components/ResearchAreas.astro';
 import Publications from '../../components/Publications.astro';
 import Skills from '../../components/Skills.astro';
 import ContactCta from '../../components/ContactCta.astro';
+import Services from '../../components/Services.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 import type { Locale } from '../../data/content';
 
@@ -27,6 +28,7 @@ const locale: Locale = 'en';
   <Stats locale={locale} />
   <Timeline locale={locale} />
   <CurrentRole locale={locale} />
+  <Services locale={locale} />
   <ResearchAreas locale={locale} />
 
   <section id="publications" class="section-pad relative z-10">
