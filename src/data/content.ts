@@ -359,9 +359,9 @@ export const it: SiteContent = {
   ],
 
   teaching: [
-    { period: 'aprile – maggio 2026', course: 'Programmazione di sistemi ciberfisici (2^ ed.)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
     { period: 'maggio – giugno 2026', course: 'Interazione efficace con l\u2019AI (2^ ed., riservata)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) riservato agli studenti dell\u2019Istituto Dal Cero di San Bonifacio.' },
     { period: 'aprile – maggio 2026', course: 'Interazione efficace con l\u2019AI (2^ ed., libera)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) aperto a tutti gli studenti delle scuole secondarie della provincia di Verona.' },
+    { period: 'aprile – maggio 2026', course: 'Programmazione di sistemi ciberfisici (2^ ed.)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
     { period: 'aprile – maggio 2025', course: 'Programmazione di sistemi ciberfisici', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) per studenti della scuola secondaria.' },
     { period: 'aprile – maggio 2025', course: 'Interazione efficace con l\u2019AI (1^ ed., libera)', place: 'Progetto Scoperta (TANDEM)', note: 'Corso di orientamento (15 ore) aperto a tutti gli studenti delle scuole secondarie della provincia di Verona.' },
     { period: 'febbraio 2023 – luglio 2024', course: 'Linguaggi e strumenti di programmazione con laboratorio', place: 'Università di Verona', note: 'Responsabile del corso: Nicola Bombieri · €840' },
@@ -721,9 +721,9 @@ export const en: SiteContent = {
   ],
 
   teaching: [
-    { period: 'April – May 2026', course: 'Programming of cyber-physical systems (2nd ed.)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
     { period: 'May – June 2026', course: 'Effective interaction with AI (2nd ed., dedicated)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for the students of the Dal Cero Institute in San Bonifacio.' },
     { period: 'April – May 2026', course: 'Effective interaction with AI (2nd ed., open)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) open to all secondary school students in the province of Verona.' },
+    { period: 'April – May 2026', course: 'Programming of cyber-physical systems (2nd ed.)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
     { period: 'April – May 2025', course: 'Programming of cyber-physical systems', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) for secondary school students.' },
     { period: 'April – May 2025', course: 'Effective interaction with AI (1st ed., open)', place: 'Scoperta Project (TANDEM)', note: 'Outreach course (15 hours) open to all secondary school students in the province of Verona.' },
     { period: 'February 2023 – July 2024', course: 'Programming languages and tools with laboratory', place: 'University of Verona', note: 'Course holder: Nicola Bombieri · €840' },

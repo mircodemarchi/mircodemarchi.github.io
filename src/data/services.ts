@@ -24,7 +24,7 @@ export interface TeachingStep {
 export interface ServicesPageContent {
   header: { eyebrow: string; title: string; text: string };
   offer: { eyebrow: string; title: string; text: string };
-  journey: { eyebrow: string; title: string; text: string; steps: TeachingStep[] };
+  journey: { eyebrow: string; title: string; text: string; steps: TeachingStep[]; detailsTitle: string };
   projects: { eyebrow: string; title: string; text: string; items: TrainingProject[] };
 }
 
@@ -65,6 +65,7 @@ const it: ServicesPageContent = {
         text: 'Aziende, università e scuole.',
       },
     ],
+    detailsTitle: 'I corsi che ho tenuto',
   },
   projects: {
     eyebrow: 'Progetti',
@@ -137,6 +138,7 @@ const en: ServicesPageContent = {
         text: 'Companies, university, and schools.',
       },
     ],
+    detailsTitle: 'Courses I have taught',
   },
   projects: {
     eyebrow: 'Projects',
