@@ -133,10 +133,10 @@ export interface SiteContent {
 
 export const it: SiteContent = {
   stats: [
-    { value: '2', label: 'prodotti SaaS con IA in produzione' },
-    { value: '90%', label: 'dei casi risolti dal modello locale, senza API' },
-    { value: '182', label: 'citazioni di 11 pubblicazioni internazionali' },
-    { value: '7', label: 'persone nel team che guido' },
+    { value: '11', label: 'pubblicazioni internazionali' },
+    { value: '110/110', label: 'con lode, due lauree' },
+    { value: '6 mesi', label: 'di ricerca in Canada' },
+    { value: '7', label: 'persone nel mio team Scrum' },
   ],
 
   timeline: [
@@ -491,10 +491,10 @@ export const it: SiteContent = {
 
 export const en: SiteContent = {
   stats: [
-    { value: '2', label: 'AI SaaS products in production' },
-    { value: '90%', label: 'of cases solved by the local model, no API' },
-    { value: '182', label: 'citations of 11 international publications' },
-    { value: '7', label: 'people in the team I lead' },
+    { value: '11', label: 'international publications' },
+    { value: '110/110', label: 'with honors, two degrees' },
+    { value: '6 months', label: 'of research in Canada' },
+    { value: '7', label: 'people in my Scrum team' },
   ],
 
   timeline: [
