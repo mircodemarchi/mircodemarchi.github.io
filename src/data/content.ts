@@ -956,7 +956,7 @@ export const ui: Record<Locale, UiStrings> = {
     hero: {
       eyebrow: 'Ciao, sono',
       role: 'Technical Project Manager · PhD in Informatica',
-      intro: 'Sviluppo software con modelli di intelligenza artificiale. In azienda guido un team di 7 persone; durante il dottorato ho studiato e ottimizzato modelli di intelligenza artificiale per dispositivi a basso consumo.',
+      intro: 'Sviluppo soluzioni software che integrano modelli di intelligenza artificiale. In azienda guido un team di 7 persone; durante il dottorato ho studiato e ottimizzato modelli di intelligenza artificiale per dispositivi a basso consumo.',
       ctaStory: 'Scopri la mia storia',
       ctaCv: 'Scarica il CV',
       photoAlt: 'Ritratto di Mirco De Marchi',
@@ -1093,7 +1093,7 @@ export const ui: Record<Locale, UiStrings> = {
     hero: {
       eyebrow: "Hi, I'm",
       role: 'Technical Project Manager · PhD in Computer Science',
-      intro: 'I build software with artificial intelligence models. In industry I lead a 7-person team; during my PhD I studied and optimized artificial intelligence models for low-power devices.',
+      intro: 'I build software solutions that integrate artificial intelligence models. In industry I lead a 7-person team; during my PhD I studied and optimized artificial intelligence models for low-power devices.',
       ctaStory: 'Discover my story',
       ctaCv: 'Download my CV (Italian)',
       photoAlt: 'Portrait of Mirco De Marchi',
