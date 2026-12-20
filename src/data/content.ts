@@ -133,10 +133,10 @@ export interface SiteContent {
 
 export const it: SiteContent = {
   stats: [
-    { value: '11', label: 'pubblicazioni internazionali' },
-    { value: '110/110', label: 'con lode, due lauree' },
-    { value: '6 mesi', label: 'di ricerca in Canada' },
-    { value: '7', label: 'persone nel mio team Scrum' },
+    { value: '2', label: 'prodotti SaaS con IA in produzione' },
+    { value: '90%', label: 'dei casi risolti dal modello locale, senza API' },
+    { value: '182', label: 'citazioni di 11 pubblicazioni internazionali' },
+    { value: '7', label: 'persone nel team che guido' },
   ],
 
   timeline: [
@@ -146,7 +146,7 @@ export const it: SiteContent = {
     { period: '2019 – 2021', title: 'Le prime collaborazioni con le aziende', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Azienda', text: 'Firmware embedded per l\u2019IoT (BOXIO) e riconoscimento vocale per la ristorazione: la ricerca incontra il prodotto.' },
     { period: '2022 – 2025', title: 'Dottorato in Informatica', place: 'Università di Verona · DIMI', tag: 'academia', tagLabel: 'Accademia', text: 'Argomento di ricerca: Intelligenza Artificiale. Analisi del movimento umano multi-modale per l\u2019edge computing: sensori IMU, stima della posa, telemedicina e sicurezza industriale.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Accademia', text: 'Sei mesi a ottimizzare reti neurali convoluzionali su dispositivi embedded dotati di GPU.' },
-    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Dopo il dottorato, la carriera in un\u2019azienda piccola: oggi guido un team di 7 persone nel software con AI per le aziende.' },
+    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Guido un team di 7 persone che ha portato in produzione due prodotti SaaS con IA: Sappylo e Nyxo.' },
   ],
 
   researchAreas: [
@@ -381,17 +381,22 @@ export const it: SiteContent = {
       place: 'ADI Labs',
       current: true,
       details: [
-        'Gestione di un team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
-        'Metodo: framework Scrum.',
+        'Guido un team di 7 persone che sviluppa prodotti SaaS con IA per HoReCa, farmaceutico, RSA e industria alimentare.',
+        'Ho portato in produzione 2 prodotti con IA, pubblicati su App Store e Google Play e usati da clienti paganti: Sappylo da 10 mesi, Nyxo da 8.',
+        'Ho introdotto Scrum e portato il team a rilasci settimanali, fino a 2-3 a settimana.',
+        'Ho guidato il passaggio da prototipo a prodotto vendibile: rilasci automatici (CI/CD), ambienti di test a scaglioni prima della produzione, infrastruttura ottimizzata.',
+        'Ho progettato con il team un\u2019architettura IA a cascata: un modello locale risolve circa il 90% dei casi e un modello via API interviene solo su quelli difficili, abbattendo i costi delle API.',
+        'Sappylo (8 mesi di sviluppo, 3 persone): monitoraggio dei frigoriferi per l\u2019HACCP che compila in automatico il registro delle temperature e segnala porte aperte, spine staccate e guasti prima che la merce vada persa.',
+        'Nyxo (10 mesi di sviluppo, 3 persone part-time): analisi delle spese che classifica in automatico l\u201985% delle voci in fattura e mostra all\u2019attivit\u00e0 dove pu\u00f2 risparmiare.',
       ],
     },
     {
       period: 'settembre 2025 – novembre 2025',
-      role: 'Sviluppo connettore ROS per sistema di visione su scheda NVIDIA',
+      role: 'Specialista ROS2, sistemi di visione',
       place: 'EDALab',
       details: [
-        'Sviluppo protocollo di comunicazione ROS2 per piattaforma embedded NVIDIA Jetson.',
-        'Ottimizzazione della pipeline di comunicazione di sistema ciberfisico di visione.',
+        'Chiamato come specialista ROS su un progetto: connettore ROS2 per un sistema di visione su NVIDIA Jetson che rileva gli oggetti e ne stima la posa.',
+        'Ottimizzazione della pipeline di comunicazione del sistema.',
       ],
     },
     {
@@ -461,30 +466,22 @@ export const it: SiteContent = {
   ],
 
   skillGroups: [
-    { title: 'Deep Learning', items: ['TensorFlow', 'PyTorch', 'TorchVision', 'C++ Torch'] },
-    { title: 'Embedded platforms', items: ['NVIDIA Jetson', 'Raspberry Pi', 'Arduino'] },
-    { title: 'Programming languages', items: ['C', 'C++', 'CUDA', 'Python', 'JavaScript'] },
-    { title: 'Software engineering', items: ['NestJS', 'NextJS', 'Postgres', 'MongoDB'] },
-    { title: 'Firmware and protocols', items: ['IAR Embedded', 'MCUXpresso SDK', 'Zigbee', 'Modbus', 'ROS', 'ZeroCopy'] }
+    { title: 'Gestione', items: ['Guida di team tecnici', 'Scrum', 'Rilasci continui (CI/CD)', 'Da prototipo a prodotto', 'Rapporto con i clienti'] },
+    { title: 'Intelligenza artificiale', items: ['Deep learning', 'Computer vision', 'Stima della posa umana', 'Pruning e quantizzazione', 'Knowledge distillation', 'Apprendimento attivo', 'Modelli locali e via API'] },
+    { title: 'Tecnologie', items: ['Python', 'PyTorch', 'TensorFlow', 'TensorRT', 'ONNX', 'C/C++', 'CUDA', 'NVIDIA Jetson', 'ROS2', 'NestJS', 'Vue.js', 'n8n'] },
   ],
 
-  tools: ['Scrum', 'GitFlow'],
+  tools: ['Scrum', 'CI/CD', 'Git'],
 
   marqueeItems: [
-    'Python',
-    'C/C++',
-    'CUDA',
-    'PyTorch',
-    'TensorFlow',
-    'ROS',
-    'ZeroCopy',
-    'Computer Vision',
-    'Edge Computing',
-    'Embedded',
-    'NVIDIA Jetson',
-    'GPU',
+    'Prodotti IA in produzione',
+    'Architetture a cascata',
+    'Ottimizzazione dei modelli',
+    'Computer vision',
+    'Edge computing',
+    'Da prototipo a prodotto',
     'Scrum',
-    'Project Management'
+    'Formazione sull\u2019IA',
   ],
 };
 
@@ -494,10 +491,10 @@ export const it: SiteContent = {
 
 export const en: SiteContent = {
   stats: [
-    { value: '11', label: 'international publications' },
-    { value: '110/110', label: 'with honors, two degrees' },
-    { value: '6 months', label: 'of research in Canada' },
-    { value: '7', label: 'people in my Scrum team' },
+    { value: '2', label: 'AI SaaS products in production' },
+    { value: '90%', label: 'of cases solved by the local model, no API' },
+    { value: '182', label: 'citations of 11 international publications' },
+    { value: '7', label: 'people in the team I lead' },
   ],
 
   timeline: [
@@ -507,7 +504,7 @@ export const en: SiteContent = {
     { period: '2019 – 2021', title: 'First collaborations with companies', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Industry', text: 'Embedded firmware for IoT (BOXIO) and speech recognition for hospitality: research meets product.' },
     { period: '2022 – 2025', title: 'PhD in Computer Science', place: 'University of Verona · DIMI', tag: 'academia', tagLabel: 'Academia', text: 'Research topic: Artificial Intelligence. Multi-modal human motion analysis for edge computing: IMU sensors, pose estimation, telemedicine, and industrial safety.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Academia', text: 'Six months optimizing convolutional neural networks on GPU-enabled embedded devices.' },
-    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'After the PhD, a career in a small company: today I lead a 7-person team building AI software for companies.' },
+    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'I lead a 7-person team that shipped two AI SaaS products to production: Sappylo and Nyxo.' },
   ],
 
   researchAreas: [
@@ -743,17 +740,22 @@ export const en: SiteContent = {
       place: 'ADI Labs',
       current: true,
       details: [
-        'Leading a team of 7 people building software with artificial intelligence models supporting companies processes.',
-        'Method: Scrum framework.',
+        'I lead a 7-person team building AI SaaS products for hospitality, pharma, care homes, and the food industry.',
+        'Shipped 2 AI products to production, published on the App Store and Google Play and used by paying customers: Sappylo for 10 months, Nyxo for 8.',
+        'Introduced Scrum and brought the team to weekly releases, up to 2-3 a week.',
+        'Led the move from prototype to sellable product: automated releases (CI/CD), staged test environments before production, optimized infrastructure.',
+        'Designed with the team a cascading AI architecture: a local model handles about 90% of cases and an API model steps in only for the hard ones, cutting API costs.',
+        'Sappylo (8 months of development, 3 people): fridge monitoring for HACCP food safety that fills in the temperature log automatically and flags open doors, unplugged units, and faults before stock is lost.',
+        'Nyxo (10 months of development, 3 part-time people): spending analytics that automatically classifies 85% of invoice lines and shows businesses where they can save.',
       ],
     },
     {
       period: 'September 2025 – November 2025',
-      role: 'Porting of ROS algorithms to NVIDIA boards for the detection and the pose estimation of objects',
+      role: 'ROS2 specialist, vision systems',
       place: 'EDALab',
       details: [
-        'Development of ROS2 communication protocol for NVIDIA Jetson embedded platform.',
-        'Optimization of the vision cyber-physical system communication pipeline.',
+        'Brought in as a ROS specialist on a project: a ROS2 connector for an NVIDIA Jetson vision system that detects objects and estimates their pose.',
+        'Optimization of the system\u2019s communication pipeline.',
       ],
     },
     {
@@ -823,30 +825,22 @@ export const en: SiteContent = {
   ],
 
   skillGroups: [
-    { title: 'Deep Learning', items: ['TensorFlow', 'PyTorch', 'TorchVision', 'C++ Torch'] },
-    { title: 'Embedded platforms', items: ['NVIDIA Jetson', 'Raspberry Pi', 'Arduino'] },
-    { title: 'Programming languages', items: ['C', 'C++', 'CUDA', 'Python', 'JavaScript'] },
-    { title: 'Software engineering', items: ['NestJS', 'NextJS', 'Postgres', 'MongoDB'] },
-    { title: 'Firmware and protocols', items: ['IAR Embedded', 'MCUXpresso SDK', 'Zigbee', 'Modbus', 'ROS', 'ZeroCopy'] }
+    { title: 'Management', items: ['Leading technical teams', 'Scrum', 'Continuous delivery (CI/CD)', 'Prototype to product', 'Customer relations'] },
+    { title: 'Artificial intelligence', items: ['Deep learning', 'Computer vision', 'Human pose estimation', 'Pruning and quantization', 'Knowledge distillation', 'Active learning', 'Local and API models'] },
+    { title: 'Technologies', items: ['Python', 'PyTorch', 'TensorFlow', 'TensorRT', 'ONNX', 'C/C++', 'CUDA', 'NVIDIA Jetson', 'ROS2', 'NestJS', 'Vue.js', 'n8n'] },
   ],
 
-  tools: ['Scrum', 'GitFlow'],
+  tools: ['Scrum', 'CI/CD', 'Git'],
 
   marqueeItems: [
-    'Python',
-    'C/C++',
-    'CUDA',
-    'PyTorch',
-    'TensorFlow',
-    'ROS',
-    'ZeroCopy',
-    'Computer Vision',
-    'Edge Computing',
-    'Embedded',
-    'NVIDIA Jetson',
-    'GPU',
+    'AI products in production',
+    'Cascading model architectures',
+    'Model optimization',
+    'Computer vision',
+    'Edge computing',
+    'Prototype to product',
     'Scrum',
-    'Project Management'
+    'AI training',
   ],
 };
 
@@ -885,6 +879,7 @@ export interface UiStrings {
     role: string;
     intro: string;
     ctaStory: string;
+    ctaCv: string;
     photoAlt: string;
     location: string;
     scrollAria: string;
@@ -929,7 +924,7 @@ export interface UiStrings {
   };
   publications: { firstAuthor: string; read: string };
   skills: { toolsHeading: string };
-  contactCta: { eyebrow: string; title: string; text: string; emailCta: string };
+  contactCta: { eyebrow: string; title: string; text: string; emailCta: string; cvCta: string };
   pageHeader: { backHome: string };
   research: { supervisor: string };
   today: string;
@@ -966,9 +961,10 @@ export const ui: Record<Locale, UiStrings> = {
     },
     hero: {
       eyebrow: 'Ciao, sono',
-      role: 'Project Manager · PhD in Computer Science · Consulenza e formazione IA',
-      intro: 'Dopo un dottorato e pubblicazioni internazionali, oggi guido un team in azienda. La ricerca resta, cambia il contesto.',
+      role: 'Technical Project Manager · Prodotti IA · PhD in Intelligenza Artificiale',
+      intro: 'Guido un team che ha portato in produzione due prodotti SaaS con IA. Vengo dalla ricerca sull\u2019ottimizzazione delle reti neurali: so come i modelli funzionano all\u2019interno, e lo uso per costruire prodotti affidabili e sostenibili nei costi.',
       ctaStory: 'Scopri la mia storia',
+      ctaCv: 'Scarica il CV',
       photoAlt: 'Ritratto di Mirco De Marchi',
       location: 'Verona, Italia',
       scrollAria: 'Scorri per scoprire di più',
@@ -995,7 +991,7 @@ export const ui: Record<Locale, UiStrings> = {
         'Sviluppatore firmware embedded per EDALab (Industria 4.0)',
         'Sviluppo software per Digital Restaurant: riconoscimento vocale e NLP',
         'Progetti finanziati in collaborazione con imprese del territorio',
-        'Oggi: Project Manager, team di 7 persone, framework Scrum',
+        'Oggi: Project Manager in ADI Labs, 2 prodotti SaaS con IA in produzione',
       ],
       industryCta: 'Scopri il mondo aziendale',
     },
@@ -1006,20 +1002,20 @@ export const ui: Record<Locale, UiStrings> = {
     },
     currentRole: {
       eyebrow: 'Oggi',
-      title: 'Project Manager in azienda',
-      text: 'Dopo il dottorato ho scelto la carriera aziendale. Oggi lavoro in ADI Labs, a Verona.',
+      title: 'Prodotti IA, dal prototipo alla produzione',
+      text: 'Dopo il dottorato ho scelto l\u2019azienda. In ADI Labs, a Verona, guido lo sviluppo di prodotti SaaS con IA usati da clienti paganti.',
       period: 'febbraio 2025 — oggi',
       location: 'Verona, Italia',
       descBefore: 'Guido un team di',
       descTeam: '7 persone',
-      descAfter: 'che sviluppa software con modelli di intelligenza artificiale.',
-      badges: ['Scrum', 'Gestione team', 'AI'],
+      descAfter: 'che sviluppa prodotti SaaS con IA per HoReCa, farmaceutico, RSA e industria alimentare.',
+      badges: ['Scrum', 'CI/CD', 'IA in produzione'],
       inBrief: 'In breve',
       summary: [
-        'Team di 7 persone',
-        'Framework Scrum',
-        'AI applicata nell\u2019operatività delle aziende',
-        'Dall\u2019idea al rilascio',
+        'Sappylo: registro HACCP delle temperature compilato in automatico e allarmi prima che la merce vada persa',
+        'Nyxo: l\u201985% delle voci in fattura classificato in automatico per capire dove risparmiare',
+        'Architettura a cascata: il modello locale risolve circa il 90% dei casi, l\u2019API solo quelli difficili',
+        'Rilasci automatici ogni settimana, fino a 2-3 a settimana',
       ],
     },
     researchAreas: {
@@ -1062,8 +1058,9 @@ export const ui: Record<Locale, UiStrings> = {
     contactCta: {
       eyebrow: 'Contatti',
       title: 'Scrivimi',
-      text: 'Vuoi conoscere il mio percorso, o portare l\u2019IA nella tua azienda o nella tua scuola? Scrivimi, rispondo volentieri.',
+      text: 'Cerchi un project manager o un ingegnere che porti l\u2019IA dal prototipo alla produzione? Oppure vuoi portare l\u2019IA nella tua azienda o nella tua scuola? Scrivimi, rispondo volentieri.',
       emailCta: "Scrivimi un'email",
+      cvCta: 'Scarica il CV',
     },
     pageHeader: { backHome: 'Torna alla home' },
     research: { supervisor: 'Supervisore:' },
@@ -1101,9 +1098,10 @@ export const ui: Record<Locale, UiStrings> = {
     },
     hero: {
       eyebrow: "Hi, I'm",
-      role: 'Project Manager · PhD in Computer Science · AI consulting & training',
-      intro: 'After a PhD and eleven publications, today I lead a team in industry. The research stays; the context changes.',
+      role: 'Technical Project Manager · AI products · PhD in Artificial Intelligence',
+      intro: 'I lead a team that shipped two AI SaaS products to production. My background is research on neural network optimization: I know how models work inside, and I use it to build products that are reliable and affordable to run.',
       ctaStory: 'Discover my story',
+      ctaCv: 'Download my CV (Italian)',
       photoAlt: 'Portrait of Mirco De Marchi',
       location: 'Verona, Italy',
       scrollAria: 'Scroll to discover more',
@@ -1130,7 +1128,7 @@ export const ui: Record<Locale, UiStrings> = {
         'Embedded firmware developer for EDALab (BOXIO, Industry 4.0)',
         'Software development for Digital Restaurant: speech recognition',
         'Funded projects in collaboration with local companies',
-        'Today: Project Manager, team of 7 people, Scrum framework',
+        'Today: Project Manager at ADI Labs, 2 AI SaaS products in production',
       ],
       industryCta: 'Explore the corporate world',
     },
@@ -1141,20 +1139,20 @@ export const ui: Record<Locale, UiStrings> = {
     },
     currentRole: {
       eyebrow: 'Today',
-      title: 'Project Manager in industry',
-      text: 'After my PhD I chose a corporate career. Today I work at ADI Labs in Verona.',
+      title: 'AI products, from prototype to production',
+      text: 'After my PhD I chose industry. At ADI Labs in Verona I lead the development of AI SaaS products used by paying customers.',
       period: 'February 2025 — today',
       location: 'Verona, Italy',
       descBefore: 'I lead a team of',
       descTeam: '7 people',
-      descAfter: 'building software with artificial intelligence models for industries needs.',
-      badges: ['Scrum', 'Team management', 'AI'],
+      descAfter: 'building AI SaaS products for hospitality, pharma, care homes, and the food industry.',
+      badges: ['Scrum', 'CI/CD', 'AI in production'],
       inBrief: 'In short',
       summary: [
-        'Team of 7 people',
-        'Scrum framework',
-        'AI applied to industries operations',
-        'From idea to release',
+        'Sappylo: HACCP temperature log filled in automatically, and alerts before stock is lost',
+        'Nyxo: 85% of invoice lines classified automatically to show where to save',
+        'Cascading architecture: the local model handles about 90% of cases, the API only the hard ones',
+        'Automated weekly releases, up to 2-3 a week',
       ],
     },
     researchAreas: {
@@ -1197,8 +1195,9 @@ export const ui: Record<Locale, UiStrings> = {
     contactCta: {
       eyebrow: 'Contact',
       title: "Let's talk?",
-      text: "Want to know my journey, or bring AI to your company or school? Write to me, I'll be happy to answer.",
+      text: "Looking for a project manager or engineer who takes AI from prototype to production? Or want to bring AI to your company or school? Write to me, I'll be happy to answer.",
       emailCta: 'Email me',
+      cvCta: 'Download my CV (Italian)',
     },
     pageHeader: { backHome: 'Back to home' },
     research: { supervisor: 'Supervisor:' },

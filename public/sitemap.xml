@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.mircodemarchi.com/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/ricerca</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/ricerca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/ricerca"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/en/ricerca</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/ricerca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/ricerca"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/azienda</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/azienda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/azienda"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/en/azienda</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/azienda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/azienda"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/servizi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/servizi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/servizi"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mircodemarchi.com/en/servizi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.mircodemarchi.com/servizi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mircodemarchi.com/en/servizi"/>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+</urlset>

@@ -31,6 +31,42 @@ const otherPath =
       ? '/en/'
       : `/en${path}`;
 const xDefaultPath = locale === 'it' ? path : otherPath;
+
+// Dati strutturati schema.org: collegano il sito ai profili e descrivono ruolo e competenze
+const personLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Mirco De Marchi',
+  url: siteUrl,
+  image: `${siteUrl}/me.jpg`,
+  jobTitle: locale === 'en' ? 'Technical Project Manager, AI products' : 'Technical Project Manager, prodotti IA',
+  worksFor: { '@type': 'Organization', name: 'ADI Labs', url: 'https://www.adilabs.it' },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: locale === 'en' ? 'University of Verona' : 'Università di Verona', url: 'https://www.univr.it' },
+  hasCredential: {
+    '@type': 'EducationalOccupationalCredential',
+    credentialCategory: 'degree',
+    name: locale === 'en' ? 'PhD in Computer Science, Artificial Intelligence' : 'Dottorato di ricerca in Informatica, Intelligenza Artificiale',
+  },
+  address: { '@type': 'PostalAddress', addressLocality: 'Verona', addressCountry: 'IT' },
+  email: 'mailto:info@mircodemarchi.com',
+  knowsLanguage: ['it', 'en'],
+  knowsAbout: [
+    'Artificial intelligence',
+    'Deep learning',
+    'Computer vision',
+    'Model optimization',
+    'Edge computing',
+    'Project management',
+    'Scrum',
+    'AI training',
+  ],
+  sameAs: [
+    'https://www.linkedin.com/in/mirco-de-marchi-03677a184/',
+    'https://github.com/mircodemarchi',
+    'https://scholar.google.com/citations?user=JsdVJ-YAAAAJ',
+    'https://orcid.org/0000-0003-2731-2816',
+  ],
+};
 ---
 
 <!doctype html>
@@ -59,6 +95,8 @@ const xDefaultPath = locale === 'it' ? path : otherPath;
     )}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
