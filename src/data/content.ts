@@ -868,6 +868,7 @@ export interface UiStrings {
     skills: string;
     contacts: string;
     services: string;
+    servicesPage: string;
     logo: string;
     linkedin: string;
     email: string;
@@ -924,6 +925,7 @@ export interface UiStrings {
     text: string;
     items: { icon: string; title: string; text: string; points: string[] }[];
     cta: string;
+    more: string;
   };
   publications: { firstAuthor: string; read: string };
   skills: { toolsHeading: string };
@@ -947,6 +949,7 @@ export const ui: Record<Locale, UiStrings> = {
       skills: 'Competenze',
       contacts: 'Contatti',
       services: 'Servizi',
+      servicesPage: 'Servizi',
       logo: 'Torna alla home',
       linkedin: 'Profilo LinkedIn',
       email: "Scrivimi un'email",
@@ -1033,25 +1036,26 @@ export const ui: Record<Locale, UiStrings> = {
         {
           icon: 'briefcase',
           title: 'Consulenza informatica per l\u2019IA',
-          text: 'Aiuto le aziende a capire dove l\u2019IA serve davvero e a portarla nel lavoro di ogni giorno.',
+          text: 'Portare l\u2019IA nei processi aziendali.',
           points: [
-            'Analisi dei processi e dei casi d\u2019uso',
+            'Analisi dei casi d\u2019uso',
             'Scelta degli strumenti e protezione dei dati',
-            'Agenti, automazioni e collegamenti con gli strumenti aziendali',
+            'Agenti e automazioni',
           ],
         },
         {
           icon: 'graduation',
           title: 'Formazione sull\u2019IA',
-          text: 'Corsi pratici, con demo dal vivo e laboratori sui problemi reali di chi partecipa.',
+          text: 'Corsi pratici, con demo dal vivo.',
           points: [
-            'Aziende: corso rapido per titolari e percorso completo a moduli',
-            'Scuole: uso consapevole dell\u2019IA e pensiero critico',
-            'Corsi di orientamento per l\u2019Università di Verona',
+            'Aziende',
+            'Scuole',
+            'Università di Verona',
           ],
         },
       ],
       cta: 'Parliamone',
+      more: 'Scopri i servizi e i progetti',
     },
     publications: { firstAuthor: 'primo autore', read: 'Leggi' },
     skills: { toolsHeading: 'Strumenti e metodi' },
@@ -1080,6 +1084,7 @@ export const ui: Record<Locale, UiStrings> = {
       skills: 'Skills',
       contacts: 'Contact',
       services: 'Services',
+      servicesPage: 'Services',
       logo: 'Back to home',
       linkedin: 'LinkedIn profile',
       email: 'Email me',
@@ -1166,25 +1171,26 @@ export const ui: Record<Locale, UiStrings> = {
         {
           icon: 'briefcase',
           title: 'IT consulting for AI',
-          text: 'I help companies understand where AI really helps and bring it into everyday work.',
+          text: 'Bringing AI into company processes.',
           points: [
-            'Analysis of processes and use cases',
+            'Use case analysis',
             'Choice of tools and data protection',
-            'Agents, automations, and integrations with company tools',
+            'Agents and automations',
           ],
         },
         {
           icon: 'graduation',
           title: 'AI training',
-          text: 'Hands-on courses with live demos and labs on the participants\u2019 real problems.',
+          text: 'Hands-on courses with live demos.',
           points: [
-            'Companies: short course for owners and full modular program',
-            'Schools: conscious use of AI and critical thinking',
-            'Outreach courses for the University of Verona',
+            'Companies',
+            'Schools',
+            'University of Verona',
           ],
         },
       ],
       cta: "Let's talk",
+      more: 'Explore services and projects',
     },
     publications: { firstAuthor: 'first author', read: 'Read' },
     skills: { toolsHeading: 'Tools and methods' },

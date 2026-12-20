@@ -7,18 +7,23 @@ import Icon from './Icon.astro';
 
 interface Props {
   locale?: Locale;
+  /** Mostra titolo e testo della sezione (false nella pagina Servizi) */
+  heading?: boolean;
+  /** Mostra i pulsanti in fondo (false nella pagina Servizi) */
+  cta?: boolean;
 }
 
-const { locale = 'it' } = Astro.props;
+const { locale = 'it', heading = true, cta = true } = Astro.props;
+const base = locale === 'en' ? '/en' : '';
 const { t } = getContent(locale);
 const { services } = t;
 ---
 
-<section id={locale === 'en' ? 'services' : 'servizi'} class="section-pad relative z-10">
+<section id={locale === 'en' ? 'services' : 'servizi'} class:list={['relative z-10', heading ? 'section-pad' : 'pb-16 sm:pb-24']}>
   <div class="container-page">
-    <SectionHeading eyebrow={services.eyebrow} title={services.title} text={services.text} center />
+    {heading && <SectionHeading eyebrow={services.eyebrow} title={services.title} text={services.text} center />}
 
-    <div class="mt-14 grid gap-6 md:grid-cols-2">
+    <div class:list={['grid gap-6 md:grid-cols-2', heading ? 'mt-14' : 'mt-10']}>
       {
         services.items.map((item, index) => (
           <Reveal delay={index * 100} rate="fast">
@@ -46,11 +51,19 @@ const { services } = t;
       }
     </div>
 
-    <div class="reveal mt-10 text-center">
-      <a href="mailto:info@mircodemarchi.com" class="btn-primary">
-        <Icon name="mail" class="size-4" />
-        {services.cta}
-      </a>
-    </div>
+    {
+      cta && (
+        <div class="reveal mt-10 flex flex-wrap justify-center gap-4">
+          <a href={`${base}/servizi`} class="btn-ghost">
+            {services.more}
+            <Icon name="arrow-right" class="size-4" />
+          </a>
+          <a href="mailto:info@mircodemarchi.com" class="btn-primary">
+            <Icon name="mail" class="size-4" />
+            {services.cta}
+          </a>
+        </div>
+      )
+    }
   </div>
 </section>
