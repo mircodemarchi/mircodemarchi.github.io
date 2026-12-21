@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { locale = 'it', limit } = Astro.props;
-const { data, t } = getContent(locale);
+const { data } = getContent(locale);
 const groups = limit ? data.skillGroups.slice(0, limit) : data.skillGroups;
 ---
 
@@ -32,18 +32,4 @@ const groups = limit ? data.skillGroups.slice(0, limit) : data.skillGroups;
       </Reveal>
     ))
   }
-  <Reveal delay={100}>
-    <div>
-      <h3 class="eyebrow">{t.skills.toolsHeading}</h3>
-      <div class="mt-4 flex flex-wrap gap-2.5">
-        {
-          data.tools.map((tool) => (
-            <span class="rounded-full border border-amber-400/40 bg-amber-400/10 px-4 py-1.5 text-sm text-amber-700 transition duration-300 hover:bg-amber-400/20 dark:text-amber-200">
-              {tool}
-            </span>
-          ))
-        }
-      </div>
-    </div>
-  </Reveal>
 </div>
