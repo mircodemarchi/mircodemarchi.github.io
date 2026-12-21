@@ -146,7 +146,7 @@ export const it: SiteContent = {
     { period: '2019 – 2021', title: 'Le prime collaborazioni con le aziende', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Azienda', text: 'Firmware embedded per l\u2019IoT (BOXIO) e riconoscimento vocale per la ristorazione: la ricerca incontra il prodotto.' },
     { period: '2022 – 2025', title: 'Dottorato in Informatica', place: 'Università di Verona · DIMI', tag: 'academia', tagLabel: 'Accademia', text: 'Argomento di ricerca: ottimizzazione di algoritmi di intelligenza artificiale per l\u2019analisi del movimento. Analisi del movimento umano multi-modale per l\u2019edge computing: sensori IMU, stima della posa, telemedicina e sicurezza industriale.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Accademia', text: 'Sei mesi a ottimizzare reti neurali convoluzionali su dispositivi embedded dotati di GPU.' },
-    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Guido un team di 7 persone che sviluppa software con modelli di intelligenza artificiale. In 12 mesi ho portato l\u2019azienda a una nuova infrastruttura, a deploy automatici e alla gestione con Scrum.' },
+    { period: 'febbraio 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Azienda', text: 'Guido un team di 7 persone che sviluppa soluzioni software che integrano modelli di intelligenza artificiale. In 12 mesi ho portato l\u2019azienda a una nuova infrastruttura, a deploy automatici e alla gestione con Scrum.' },
   ],
 
   researchAreas: [
@@ -380,7 +380,7 @@ export const it: SiteContent = {
       place: 'ADI Labs',
       current: true,
       details: [
-        'Gestione di un team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
+        'Gestione di un team di 7 persone per lo sviluppo di soluzioni software che integrano modelli di intelligenza artificiale a supporto dei processi aziendali.',
         'In 12 mesi ho portato l\u2019azienda a una nuova infrastruttura, a un framework di sviluppo con deploy automatici e alla gestione dei progetti con Scrum, con rilasci settimanali (fino a 2-3 a settimana).',
         '2 prodotti SaaS con intelligenza artificiale pubblicati su App Store e Google Play, per HoReCa, farmaceutico, RSA e industria alimentare.',
         'Progettazione, insieme al team, di un\u2019architettura a cascata: un modello locale risolve circa il 90% dei casi e un modello via API interviene solo su quelli pi\u00f9 difficili, riducendo i costi.',
@@ -501,7 +501,7 @@ export const en: SiteContent = {
     { period: '2019 – 2021', title: 'First collaborations with companies', place: 'EDALab · Digital Restaurant', tag: 'industry', tagLabel: 'Industry', text: 'Embedded firmware for IoT (BOXIO) and speech recognition for hospitality: research meets product.' },
     { period: '2022 – 2025', title: 'PhD in Computer Science', place: 'University of Verona · DIMI', tag: 'academia', tagLabel: 'Academia', text: 'Research topic: optimization of artificial intelligence algorithms for human motion analysis. Multi-modal human motion analysis for edge computing: IMU sensors, pose estimation, telemedicine, and industrial safety.' },
     { period: '2024', title: 'Visiting Student', place: 'University of Waterloo, Canada', tag: 'academia', tagLabel: 'Academia', text: 'Six months optimizing convolutional neural networks on GPU-enabled embedded devices.' },
-    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'I lead a 7-person team building software with artificial intelligence models. In 12 months I moved the company to a new infrastructure, automated deployments, and Scrum.' },
+    { period: 'February 2025', title: 'Project Manager', place: 'ADI Labs · Verona', tag: 'industry', tagLabel: 'Industry', text: 'I lead a 7-person team building software solutions that integrate artificial intelligence models. In 12 months I moved the company to a new infrastructure, automated deployments, and Scrum.' },
   ],
 
   researchAreas: [
@@ -736,7 +736,7 @@ export const en: SiteContent = {
       place: 'ADI Labs',
       current: true,
       details: [
-        'Leading a team of 7 people building software with artificial intelligence models to support business processes.',
+        'Leading a team of 7 people building software solutions that integrate artificial intelligence models to support business processes.',
         'In 12 months I moved the company to a new infrastructure, a development framework with automated deployments, and Scrum project management, with weekly releases (up to 2-3 a week).',
         '2 SaaS products with artificial intelligence published on the App Store and Google Play, for hospitality, pharma, care homes, and the food industry.',
         'Designed with the team a cascading architecture: a local model handles about 90% of cases and an API model steps in only for the hardest ones, cutting costs.',
@@ -1002,7 +1002,7 @@ export const ui: Record<Locale, UiStrings> = {
       location: 'Verona, Italia',
       descBefore: 'Guido un team di',
       descTeam: '7 persone',
-      descAfter: 'che sviluppa software con modelli di intelligenza artificiale a supporto dei processi aziendali.',
+      descAfter: 'che sviluppa soluzioni software che integrano modelli di intelligenza artificiale a supporto dei processi aziendali.',
       badges: ['Scrum', 'CI/CD', 'IA'],
       inBrief: 'In breve',
       summary: [
@@ -1139,7 +1139,7 @@ export const ui: Record<Locale, UiStrings> = {
       location: 'Verona, Italy',
       descBefore: 'I lead a team of',
       descTeam: '7 people',
-      descAfter: 'building software with artificial intelligence models to support business processes.',
+      descAfter: 'building software solutions that integrate artificial intelligence models to support business processes.',
       badges: ['Scrum', 'CI/CD', 'AI'],
       inBrief: 'In short',
       summary: [

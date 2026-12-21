@@ -4,7 +4,7 @@
 
 ## Esperienza
 
-- Project Manager, ADI Labs, Verona (febbraio 2025 – oggi): team di 7 persone per lo sviluppo di software con modelli di intelligenza artificiale a supporto dei processi aziendali. In 12 mesi ha portato l'azienda a una nuova infrastruttura, a un framework di sviluppo con deploy automatici e alla gestione dei progetti con Scrum. Architettura a cascata in cui un modello locale risolve circa il 90% dei casi; classificazione automatica dell'85% delle voci delle fatture.
+- Project Manager, ADI Labs, Verona (febbraio 2025 – oggi): team di 7 persone per lo sviluppo di soluzioni software che integrano modelli di intelligenza artificiale a supporto dei processi aziendali. In 12 mesi ha portato l'azienda a una nuova infrastruttura, a un framework di sviluppo con deploy automatici e alla gestione dei progetti con Scrum. Architettura a cascata in cui un modello locale risolve circa il 90% dei casi; classificazione automatica dell'85% delle voci delle fatture.
 - Dottorato di ricerca in Informatica, Università di Verona (2022 – 2025), argomento di ricerca: ottimizzazione di algoritmi di intelligenza artificiale per l'analisi del movimento. Ottimizzazione di modelli (pruning, quantizzazione, knowledge distillation), stima della posa umana su dispositivi edge, fusione di sensori indossabili e telecamere. Visiting student alla University of Waterloo (2024).
 - Docente di corsi di orientamento sull'intelligenza artificiale, Università di Verona, Progetto Scoperta (2025 – oggi); tutor didattico universitario (2019 – 2024).
 
